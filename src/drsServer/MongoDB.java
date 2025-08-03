@@ -76,8 +76,8 @@ public class MongoDB {
 	
 	//Create document from String array
 	public static Document makeDocument(String[] member) {
-		return new Document("username", member[0])
-				.append("password", member[1]);
+		return new Document("name", member[0])
+				.append("description", member[1]).append("guide", member[2]);
 	}
 	/*
 	//Update a document in a collection
@@ -96,5 +96,36 @@ public class MongoDB {
 	private static void clearCollection(MongoCollection<Document> coll) {
 		coll.deleteMany(new Document());
 	}
-
+	
+	public static void addSong(Document doc,MongoCollection<Document> coll) {
+		
+//		if(checkCustomer(doc,coll)==false) {
+//			Document memberDoc = makeDocument(doc);
+			coll.insertOne(doc);
+//		}
+		
+	}	
+/*	
+	public static boolean checkCustomer(Customer customer,MongoCollection<Document> coll) {
+		
+		Document memberDoc = makeDocument(customer.getMongoString());
+		FindIterable<Document> documents = coll.find();
+		Iterator<Document> it = documents.iterator();
+		
+		boolean isCustomer = false;
+		
+		while(it.hasNext()) {
+			Document doc = it.next();
+			if((doc.get("username").equals(memberDoc.get("username"))) &&
+				doc.get("password").equals(memberDoc.get("password"))) {		
+				isCustomer = true;
+				break;
+			}			
+		}
+		
+		return isCustomer;
+		
+	}
+	
+*/
 }
