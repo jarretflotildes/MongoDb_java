@@ -1,2412 +1,3272 @@
 [
   {
-    "name": "Easy",
-    "description": "Artist: Normal\nAlbum: DANCERUSH STARDOM\nBPM: Unknown\nLength: Unknown",
-    "guide": "Dance guide for Easy"
-  },
-  {
-    "name": "LADY",
-    "description": "Artist: ちゃんみな\nAlbum: LADY (2017)\nBPM: 98\nLength: 1:31",
-    "guide": "Dance guide for LADY"
-  },
-  {
-    "name": "MEGA SHAKE IT !",
-    "description": "Artist: キュウソネコカミ\nAlbum: MEGA SHAKE IT!/ハッピーポンコツ (2015)\nBPM: 190\nLength: 2:00",
-    "guide": "Dance guide for MEGA SHAKE IT !"
-  },
-  {
-    "name": "PERFECT HUMAN",
-    "description": "Artist: RADIO FISH\nAlbum: PERFECT HUMAN (2016)\nBPM: 128\nLength: 1:44",
-    "guide": "Dance guide for PERFECT HUMAN"
-  },
-  {
-    "name": "Revolution",
-    "description": "Artist: BRADIO\nAlbum: FREEDOM (2017)\nBPM: 153\nLength: 1:58",
-    "guide": "Dance guide for Revolution"
-  },
-  {
-    "name": "SKY's the limit",
-    "description": "Artist: ぼくのりりっくのぼうよみ\nAlbum: SKY's the limit/つきとさなぎ (2017)\nBPM: 120\nLength: 1:56",
-    "guide": "Dance guide for SKY's the limit"
-  },
-  {
-    "name": "Summer Venus",
-    "description": "Artist: KEYTALK\nAlbum: PARADISE (2017)\nBPM: 152\nLength: 1:44",
-    "guide": "Dance guide for Summer Venus"
-  },
-  {
-    "name": "Without You",
-    "description": "Artist: 夜の本気ダンス\nAlbum: Without You / LIBERTY (2016)\nBPM: 150\nLength: 2:00",
-    "guide": "Dance guide for Without You"
+    "name": "Sky Is The Limit",
+    "artist": "ぼくのりりっくのぼうよみ",
+    "album": "SKY's the limit/つきとさなぎ (2017)",
+    "bpm": 120,
+    "length": "1:56",
+    "guide": "Dance guide for SKY's the limit",
+    "original_name": "SKY's the limit"
   },
   {
     "name": "ハッピーシンセサイザ",
-    "description": "Artist: EasyPop\nAlbum: EXIT TUNES PRESENTS Vocalonation feat. 初音ミク (2011)\nBPM: 127\nLength: 2:05",
-    "guide": "Dance guide for ハッピーシンセサイザ"
+    "artist": "EasyPop",
+    "album": "EXIT TUNES PRESENTS Vocalonation feat. 初音ミク (2011)",
+    "bpm": 127,
+    "length": "2:05",
+    "guide": "Dance guide for ハッピーシンセサイザ",
+    "original_name": "ハッピーシンセサイザ"
   },
   {
-    "name": "君と野獣",
-    "description": "Artist: バンドハラスメント\nAlbum: 君がいて (2017)\nBPM: 196\nLength: 2:00",
-    "guide": "Dance guide for 君と野獣"
-  },
-  {
-    "name": "オンリーワンダー",
-    "description": "Artist: フレデリック\nAlbum: オンリーワンダー (2016)\nBPM: 168\nLength: 1:43",
-    "guide": "Dance guide for オンリーワンダー"
-  },
-  {
-    "name": "制服のマネキン",
-    "description": "Artist: 乃木坂46\nAlbum: 制服のマネキン (2012)\nBPM: 130\nLength: 1:52",
-    "guide": "Dance guide for 制服のマネキン"
-  },
-  {
-    "name": "サイレントマジョリティー",
-    "description": "Artist: 欅坂46\nAlbum: サイレントマジョリティー (2016)\nBPM: 123\nLength: 1:51",
-    "guide": "Dance guide for サイレントマジョリティー"
-  },
-  {
-    "name": "シュガーソングとビターステップ",
-    "description": "Artist: UNISON SQUARE GARDEN\nAlbum: シュガーソングとビターステップ (2015)\nBPM: 132\nLength: 1:50",
-    "guide": "Dance guide for シュガーソングとビターステップ"
-  },
-  {
-    "name": "BOOMBAYAH-JP ver.-",
-    "description": "Artist: BLACKPINK\nAlbum: BLACKPINK (2017)\nBPM: 125\nLength: 2:02",
-    "guide": "Dance guide for BOOMBAYAH-JP ver.-"
-  },
-  {
-    "name": "Crackin (Martin Garrix Edit)",
-    "description": "Artist: Bassjackers\nAlbum: Crackin (Martin Garrix Edit) (2014)\nBPM: 128\nLength: 1:27",
-    "guide": "Dance guide for Crackin (Martin Garrix Edit)"
-  },
-  {
-    "name": "Little Drop",
-    "description": "Artist: Dropgun\nAlbum: Little Drop (2017)\nBPM: 138\nLength: 1:30",
-    "guide": "Dance guide for Little Drop"
-  },
-  {
-    "name": "REALLY REALLY-Japanese version-",
-    "description": "Artist: WINNER\nAlbum: FATE NUMBER FOR (2017)\nBPM: 103\nLength: 2:07",
-    "guide": "Dance guide for REALLY REALLY-Japanese version-"
-  },
-  {
-    "name": "Break Free ft.Zedd",
-    "description": "Artist: Ariana Grande\nAlbum: Break Free (2014)\nBPM: 130\nLength: 1:58",
-    "guide": "Dance guide for Break Free ft.Zedd"
-  },
-  {
-    "name": "Hoohah",
-    "description": "Artist: Fox Stevenson & Curbi\nAlbum: Hoohah (2015)\nBPM: 126\nLength: 1:37",
-    "guide": "Dance guide for Hoohah"
-  },
-  {
-    "name": "Keep On Rising",
-    "description": "Artist: Fedde Le Grand vs Ian Carey\nAlbum: Keep On Rising (2017)\nBPM: 128\nLength: 1:40",
-    "guide": "Dance guide for Keep On Rising"
-  },
-  {
-    "name": "What Do You Mean?",
-    "description": "Artist: Justin Bieber\nAlbum: What Do You Mean? (2015)\nBPM: 125\nLength: 1:38",
-    "guide": "Dance guide for What Do You Mean?"
-  },
-  {
-    "name": "Dat Disco Swindle",
-    "description": "Artist: Firebeatz & Schella\nAlbum: Dat Disco Swindle (2016)\nBPM: 126\nLength: 1:50",
-    "guide": "Dance guide for Dat Disco Swindle"
-  },
-  {
-    "name": "Graveyard",
-    "description": "Artist: KURA\nAlbum: Graveyard (2016)\nBPM: 128\nLength: 1:37",
-    "guide": "Dance guide for Graveyard"
-  },
-  {
-    "name": "VISIONARY",
-    "description": "Artist: LOTTY\nAlbum: VISIONARY (2017)\nBPM: 128\nLength: 1:36",
-    "guide": "Dance guide for VISIONARY"
-  },
-  {
-    "name": "女々しくて",
-    "description": "Artist: ゴールデンボンバー\nAlbum: 女々しくて (2009)\nBPM: 143\nLength: 1:49",
-    "guide": "Dance guide for 女々しくて"
-  },
-  {
-    "name": "Let's Go",
-    "description": "Artist: Lucas & Steve x Mike Williams x Curbi\nAlbum: Let's Go (2017)\nBPM: 126\nLength: 1:32",
-    "guide": "Dance guide for Let's Go"
-  },
-  {
-    "name": "Sweets (Soda Pop)",
-    "description": "Artist: Fox Stevenson\nAlbum: Sweets (Soda Pop) (2014)\nBPM: 128\nLength: 1:39",
-    "guide": "Dance guide for Sweets (Soda Pop)"
-  },
-  {
-    "name": "Drop That Low (When I Dip)",
-    "description": "Artist: Tujamo\nAlbum: Drop That Low (When I Dip) (2016)\nBPM: 126\nLength: 1:33",
-    "guide": "Dance guide for Drop That Low (When I Dip)"
-  },
-  {
-    "name": "Louder",
-    "description": "Artist: MOTi\nAlbum: Louder (2016)\nBPM: 128\nLength: 1:28",
-    "guide": "Dance guide for Louder"
-  },
-  {
-    "name": "POP TEAM EPIC",
-    "description": "Artist: 上坂すみれ\nAlbum: POP TEAM EPIC (2018)\nBPM: 142\nLength: 1:52",
-    "guide": "Dance guide for POP TEAM EPIC"
-  },
-  {
-    "name": "BANG BANG BANG",
-    "description": "Artist: BIGBANG\nAlbum: BANG BANG BANG (2016)\nBPM: 135\nLength: 1:28",
-    "guide": "Dance guide for BANG BANG BANG"
-  },
-  {
-    "name": "Fly Away",
-    "description": "Artist: Joi Stone\nAlbum: Fly Away (2017)\nBPM: 126\nLength: 1:35",
-    "guide": "Dance guide for Fly Away"
-  },
-  {
-    "name": "U.S.A.",
-    "description": "Artist: DA PUMP\nAlbum: U.S.A. (2018)\nBPM: 177\nLength: 2:04",
-    "guide": "Dance guide for U.S.A."
-  },
-  {
-    "name": "trigger",
-    "description": "Artist: lol-エルオーエル-\nAlbum: lml (2018)\nBPM: 135\nLength: 2:01",
-    "guide": "Dance guide for trigger"
-  },
-  {
-    "name": "The Light",
-    "description": "Artist: W&W ft. Kizuna AI\nAlbum: The Light (2019)\nBPM: 160\nLength: 1:45",
-    "guide": "Dance guide for The Light"
-  },
-  {
-    "name": "Carnival",
-    "description": "Artist: Higher5\nAlbum: Carnival (2019)\nBPM: 128\nLength: 1:35",
-    "guide": "Dance guide for Carnival"
-  },
-  {
-    "name": "Crank It Up",
-    "description": "Artist: Higher5\nAlbum: Crank It Up (2019)\nBPM: 128\nLength: 1:40",
-    "guide": "Dance guide for Crank It Up"
-  },
-  {
-    "name": "41 Days",
-    "description": "Artist: Merk & Kremont\nAlbum: 41 Days (2016)\nBPM: 128\nLength: 1:32",
-    "guide": "Dance guide for 41 Days"
-  },
-  {
-    "name": "One Word",
-    "description": "Artist: Deadly Zoo\nAlbum: One Word (2017)\nBPM: 107\nLength: 1:58",
-    "guide": "Dance guide for One Word"
-  },
-  {
-    "name": "Rip It Off (Now) Rip It Off",
-    "description": "Artist: かめりあ feat. kradness\nAlbum: Xroniàl Xéro (2020)\nBPM: 135\nLength: 1:56",
-    "guide": "Dance guide for Rip It Off (Now) Rip It Off"
-  },
-  {
-    "name": "EMPIRE",
-    "description": "Artist: Aeons\nAlbum: EMPIRE (2019)\nBPM: 128\nLength: 1:33",
-    "guide": "Dance guide for EMPIRE"
-  },
-  {
-    "name": "HIT IT!",
-    "description": "Artist: Higher5\nAlbum: HIT IT! (2019)\nBPM: 128\nLength: 1:42",
-    "guide": "Dance guide for HIT IT!"
-  },
-  {
-    "name": "紅蓮華",
-    "description": "Artist: (LiSA)\nAlbum: 紅蓮華 (2019)\nBPM: 135\nLength: 1:32",
-    "guide": "Dance guide for 紅蓮華"
-  },
-  {
-    "name": "BAAM",
-    "description": "Artist: MOMOLAND\nAlbum: Fun to the World (2018)\nBPM: 127\nLength: 1:44",
-    "guide": "Dance guide for BAAM"
-  },
-  {
-    "name": "HIP",
-    "description": "Artist: Mamamoo\nAlbum: reality in BLACK (2019)\nBPM: 138\nLength: 1:40",
-    "guide": "Dance guide for HIP"
-  },
-  {
-    "name": "Valkyrie",
-    "description": "Artist: ONEUS\nAlbum: LIGHT US (2019)\nBPM: 128\nLength: 1:33",
-    "guide": "Dance guide for Valkyrie"
-  },
-  {
-    "name": "BBoom BBoom",
-    "description": "Artist: MOMOLAND\nAlbum: Great! (2018)\nBPM: 126\nLength: 1:43",
-    "guide": "Dance guide for BBoom BBoom"
-  },
-  {
-    "name": "The Stealer",
-    "description": "Artist: THE BOYZ\nAlbum: CHASE (2020)\nBPM: 116\nLength: 1:42",
-    "guide": "Dance guide for The Stealer"
-  },
-  {
-    "name": "Twilight",
-    "description": "Artist: ONEUS\nAlbum: RAISE US (2019)\nBPM: 117\nLength: 1:45",
-    "guide": "Dance guide for Twilight"
-  },
-  {
-    "name": "Make you happy",
-    "description": "Artist: NiziU\nAlbum: Make you happy (2020)\nBPM: 160\nLength: 1:59",
-    "guide": "Dance guide for Make you happy"
-  },
-  {
-    "name": "怪物",
-    "description": "Artist: YOASOBI\nAlbum: 怪物 (2021)\nBPM: 170\nLength: 1:38",
-    "guide": "Dance guide for 怪物"
-  },
-  {
-    "name": "うっせぇわ",
-    "description": "Artist: Ado\nAlbum: うっせぇわ (2020)\nBPM: 178\nLength: 2:14",
-    "guide": "Dance guide for うっせぇわ"
-  },
-  {
-    "name": "BOOMBAYAH-JP ver.- ANOTHER EDITION",
-    "description": "Artist: BLACKPINK\nAlbum: BLACKPINK (2017)\nBPM: 125\nLength: 2:02",
-    "guide": "Dance guide for BOOMBAYAH-JP ver.- ANOTHER EDITION"
-  },
-  {
-    "name": "U.S.A. ANOTHER EDITION",
-    "description": "Artist: DA PUMP\nAlbum: U.S.A. (2018)\nBPM: 177\nLength: 2:04",
-    "guide": "Dance guide for U.S.A. ANOTHER EDITION"
-  },
-  {
-    "name": "紅蓮華 ANOTHER EDITION",
-    "description": "Artist: (LiSA)\nAlbum: 紅蓮華 (2019)\nBPM: 135\nLength: 1:32",
-    "guide": "Dance guide for 紅蓮華 ANOTHER EDITION"
-  },
-  {
-    "name": "女々しくて ANOTHER EDITION",
-    "description": "Artist: ゴールデンボンバー\nAlbum: 女々しくて (2009)\nBPM: 143\nLength: 1:49",
-    "guide": "Dance guide for 女々しくて ANOTHER EDITION"
-  },
-  {
-    "name": "EZ DO DANCE",
-    "description": "Artist: (TRF)\nAlbum: EZ DO DANCE (1993)\nBPM: 140\nLength: 1:35",
-    "guide": "Dance guide for EZ DO DANCE"
-  },
-  {
-    "name": "群青",
-    "description": "Artist: (YOASOBI)\nAlbum: 群青 (2020)\nBPM: 135\nLength: 1:56",
-    "guide": "Dance guide for 群青"
-  },
-  {
-    "name": "Pretender",
-    "description": "Artist: (Official髭男dism)\nAlbum: Pretender (2019)\nBPM: 92\nLength: 1:58",
-    "guide": "Dance guide for Pretender"
+    "name": "Rip It Off Now Rip It Off",
+    "artist": "かめりあ feat. kradness",
+    "album": "Xroniàl Xéro (2020)",
+    "bpm": 135,
+    "length": "1:56",
+    "guide": "Dance guide for Rip It Off (Now) Rip It Off",
+    "original_name": "Rip It Off (Now) Rip It Off"
   },
   {
     "name": "SOUVENIR",
-    "description": "Artist: (BUMP OF CHICKEN)\nAlbum: SOUVENIR (2022)\nBPM: 158\nLength: 1:31",
-    "guide": "Dance guide for SOUVENIR"
+    "artist": "(BUMP OF CHICKEN)",
+    "album": "SOUVENIR (2022)",
+    "bpm": 158,
+    "length": "1:31",
+    "guide": "Dance guide for SOUVENIR",
+    "original_name": "SOUVENIR"
   },
   {
-    "name": "Death by Glamour / 華麗なる死闘",
-    "description": "Artist: Toby Fox\nAlbum: UNDERTALE Soundtrack (2015)\nBPM: 148\nLength: 2:14",
-    "guide": "Dance guide for Death by Glamour / 華麗なる死闘"
+    "name": "Death by Glamour _ 華麗なる死闘",
+    "artist": "Toby Fox",
+    "album": "UNDERTALE Soundtrack (2015)",
+    "bpm": 148,
+    "length": "2:14",
+    "guide": "Dance guide for Death by Glamour / 華麗なる死闘",
+    "original_name": "Death by Glamour / 華麗なる死闘"
   },
   {
     "name": "MEGALOVANIA",
-    "description": "Artist: Toby Fox\nAlbum: UNDERTALE Soundtrack (2015)\nBPM: 120\nLength: 2:01",
-    "guide": "Dance guide for MEGALOVANIA"
+    "artist": "Toby Fox",
+    "album": "UNDERTALE Soundtrack (2015)",
+    "bpm": 120,
+    "length": "2:01",
+    "guide": "Dance guide for MEGALOVANIA",
+    "original_name": "MEGALOVANIA"
   },
   {
-    "name": "Dummy! / 怒りのマネキン！",
-    "description": "Artist: Toby Fox\nAlbum: UNDERTALE Soundtrack (2015)\nBPM: 125\nLength: 1:50",
-    "guide": "Dance guide for Dummy! / 怒りのマネキン！"
+    "name": "Dummy _ 怒りのマネキン",
+    "artist": "Toby Fox",
+    "album": "UNDERTALE Soundtrack (2015)",
+    "bpm": 125,
+    "length": "1:50",
+    "guide": "Dance guide for Dummy! / 怒りのマネキン！",
+    "original_name": "Dummy! / 怒りのマネキン！"
   },
   {
-    "name": "Spider Dance / スパイダーダンス",
-    "description": "Artist: Toby Fox\nAlbum: UNDERTALE Soundtrack (2015)\nBPM: 230\nLength: 1:46",
-    "guide": "Dance guide for Spider Dance / スパイダーダンス"
+    "name": "Spider Dance _ スパイダーダンス",
+    "artist": "Toby Fox",
+    "album": "UNDERTALE Soundtrack (2015)",
+    "bpm": 230,
+    "length": "1:46",
+    "guide": "Dance guide for Spider Dance / スパイダーダンス",
+    "original_name": "Spider Dance / スパイダーダンス"
   },
   {
     "name": "CIAO",
-    "description": "Artist: Merk & Kremont\nAlbum: CIAO (2016)\nBPM: 129\nLength: 1:56",
-    "guide": "Dance guide for CIAO"
+    "artist": "Merk & Kremont",
+    "album": "CIAO (2016)",
+    "bpm": 129,
+    "length": "1:56",
+    "guide": "Dance guide for CIAO",
+    "original_name": "CIAO"
   },
   {
-    "name": "DANCE RUSH 遊び方 1",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:58",
-    "guide": "Dance guide for DANCE RUSH 遊び方 1"
-  },
-  {
-    "name": "ダウン＆スライドレッスン",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:22",
-    "guide": "Dance guide for ダウン＆スライドレッスン"
+    "name": "ダウンスライドレッスン",
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:22",
+    "guide": "Dance guide for ダウン＆スライドレッスン",
+    "original_name": "ダウン＆スライドレッスン"
   },
   {
     "name": "ランニングマンレッスン",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:29",
-    "guide": "Dance guide for ランニングマンレッスン"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:29",
+    "guide": "Dance guide for ランニングマンレッスン",
+    "original_name": "ランニングマンレッスン"
   },
   {
     "name": "Tステップレッスン",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:45",
-    "guide": "Dance guide for Tステップレッスン"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:45",
+    "guide": "Dance guide for Tステップレッスン",
+    "original_name": "Tステップレッスン"
   },
   {
     "name": "ランニングマンレッスン応用編",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:30",
-    "guide": "Dance guide for ランニングマンレッスン応用編"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:30",
+    "guide": "Dance guide for ランニングマンレッスン応用編",
+    "original_name": "ランニングマンレッスン応用編"
   },
   {
     "name": "Tステップレッスン応用編",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:30",
-    "guide": "Dance guide for Tステップレッスン応用編"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:30",
+    "guide": "Dance guide for Tステップレッスン応用編",
+    "original_name": "Tステップレッスン応用編"
   },
   {
-    "name": "ランニングマン＆Tステップレッスン複合編",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:47",
-    "guide": "Dance guide for ランニングマン＆Tステップレッスン複合編"
+    "name": "ランニングマンTステップレッスン複合編",
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:47",
+    "guide": "Dance guide for ランニングマン＆Tステップレッスン複合編",
+    "original_name": "ランニングマン＆Tステップレッスン複合編"
   },
   {
-    "name": "ランニングマン＆Tステップレッスン複合編2",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:30",
-    "guide": "Dance guide for ランニングマン＆Tステップレッスン複合編2"
+    "name": "ランニングマンTステップレッスン複合編",
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:30",
+    "guide": "Dance guide for ランニングマン＆Tステップレッスン複合編2",
+    "original_name": "ランニングマン＆Tステップレッスン複合編2"
   },
   {
     "name": "ランニングマンレッスン 炎の特訓編",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:47",
-    "guide": "Dance guide for ランニングマンレッスン 炎の特訓編"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:47",
+    "guide": "Dance guide for ランニングマンレッスン 炎の特訓編",
+    "original_name": "ランニングマンレッスン 炎の特訓編"
   },
   {
     "name": "Tステップレッスン 炎の特訓編",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:47",
-    "guide": "Dance guide for Tステップレッスン 炎の特訓編"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:47",
+    "guide": "Dance guide for Tステップレッスン 炎の特訓編",
+    "original_name": "Tステップレッスン 炎の特訓編"
   },
   {
     "name": "チャールストンレッスン",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:38",
-    "guide": "Dance guide for チャールストンレッスン"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:38",
+    "guide": "Dance guide for チャールストンレッスン",
+    "original_name": "チャールストンレッスン"
   },
   {
     "name": "スポンジボブレッスン",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:38",
-    "guide": "Dance guide for スポンジボブレッスン"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:38",
+    "guide": "Dance guide for スポンジボブレッスン",
+    "original_name": "スポンジボブレッスン"
   },
   {
     "name": "ステップバリエーション1",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:55",
-    "guide": "Dance guide for ステップバリエーション1"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:55",
+    "guide": "Dance guide for ステップバリエーション1",
+    "original_name": "ステップバリエーション1"
   },
   {
     "name": "ステップバリエーション2",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 2:23",
-    "guide": "Dance guide for ステップバリエーション2"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "2:23",
+    "guide": "Dance guide for ステップバリエーション2",
+    "original_name": "ステップバリエーション2"
   },
   {
     "name": "クラブステップレッスン",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:47",
-    "guide": "Dance guide for クラブステップレッスン"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:47",
+    "guide": "Dance guide for クラブステップレッスン",
+    "original_name": "クラブステップレッスン"
   },
   {
     "name": "リバースランニングマンレッスン",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 2:05",
-    "guide": "Dance guide for リバースランニングマンレッスン"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "2:05",
+    "guide": "Dance guide for リバースランニングマンレッスン",
+    "original_name": "リバースランニングマンレッスン"
   },
   {
     "name": "リバースTステップレッスン",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:47",
-    "guide": "Dance guide for リバースTステップレッスン"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:47",
+    "guide": "Dance guide for リバースTステップレッスン",
+    "original_name": "リバースTステップレッスン"
   },
   {
     "name": "ステップバリエーション3",
-    "description": "Artist: \nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 2:15",
-    "guide": "Dance guide for ステップバリエーション3"
+    "artist": "",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "2:15",
+    "guide": "Dance guide for ステップバリエーション3",
+    "original_name": "ステップバリエーション3"
   },
   {
     "name": "Small Steps",
-    "description": "Artist: かめりあ\nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:34",
-    "guide": "Dance guide for Small Steps"
+    "artist": "かめりあ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:34",
+    "guide": "Dance guide for Small Steps",
+    "original_name": "Small Steps"
   },
   {
     "name": "Awakening Wings",
-    "description": "Artist: 伊達朱里紗\nAlbum: DANCERUSH STARDOM\nBPM: 190\nLength: 1:32",
-    "guide": "Dance guide for Awakening Wings"
+    "artist": "伊達朱里紗",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 190,
+    "length": "1:32",
+    "guide": "Dance guide for Awakening Wings",
+    "original_name": "Awakening Wings"
   },
   {
     "name": "50th Memorial Songs -Beginning Story-",
-    "description": "Artist: BEMANI Sound Team\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 2:08",
-    "guide": "Dance guide for 50th Memorial Songs -Beginning Story-"
+    "artist": "BEMANI Sound Team",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "2:08",
+    "guide": "Dance guide for 50th Memorial Songs -Beginning Story-",
+    "original_name": "50th Memorial Songs -Beginning Story-"
   },
   {
-    "name": "50th Memorial Songs -二人の時 ～under the cherry blossoms～-",
-    "description": "Artist: BEMANI Sound Team\nAlbum: DANCERUSH STARDOM\nBPM: 160\nLength: 2:05",
-    "guide": "Dance guide for 50th Memorial Songs -二人の時 ～under the cherry blossoms～-"
+    "name": "50th Memorial Songs -二人の時 under the cherry blossoms-",
+    "artist": "BEMANI Sound Team",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 160,
+    "length": "2:05",
+    "guide": "Dance guide for 50th Memorial Songs -二人の時 ～under the cherry blossoms～-",
+    "original_name": "50th Memorial Songs -二人の時 ～under the cherry blossoms～-"
   },
   {
     "name": "50th Memorial Songs -Flagship medley-",
-    "description": "Artist: BEMANI Sound Team\nAlbum: DANCERUSH STARDOM\nBPM: 135-175\nLength: 1:52",
-    "guide": "Dance guide for 50th Memorial Songs -Flagship medley-"
+    "artist": "BEMANI Sound Team",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      135,
+      175
+    ],
+    "length": "1:52",
+    "guide": "Dance guide for 50th Memorial Songs -Flagship medley-",
+    "original_name": "50th Memorial Songs -Flagship medley-"
   },
   {
     "name": "50th Memorial Songs -The BEMANI History-",
-    "description": "Artist: BEMANI Sound Team\nAlbum: DANCERUSH STARDOM\nBPM: 136\nLength: 1:58",
-    "guide": "Dance guide for 50th Memorial Songs -The BEMANI History-"
+    "artist": "BEMANI Sound Team",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 136,
+    "length": "1:58",
+    "guide": "Dance guide for 50th Memorial Songs -The BEMANI History-",
+    "original_name": "50th Memorial Songs -The BEMANI History-"
   },
   {
-    "name": "smooooch・∀・",
-    "description": "Artist: kors k\nAlbum: BEMANI 8bit collection.\nBPM: 177\nLength: 1:55",
-    "guide": "Dance guide for smooooch・∀・"
+    "name": "smooooch",
+    "artist": "kors k",
+    "album": "BEMANI 8bit collection.",
+    "bpm": 177,
+    "length": "1:55",
+    "guide": "Dance guide for smooooch・∀・",
+    "original_name": "smooooch・∀・"
   },
   {
     "name": "Saturday Night Love",
-    "description": "Artist: Sota feat. Brenda V.\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:37",
-    "guide": "Dance guide for Saturday Night Love"
+    "artist": "Sota feat. Brenda V.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:37",
+    "guide": "Dance guide for Saturday Night Love",
+    "original_name": "Saturday Night Love"
   },
   {
     "name": "LUV CAN SAVE U",
-    "description": "Artist: HIDEKI NAGANUMA\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 2:07",
-    "guide": "Dance guide for LUV CAN SAVE U"
+    "artist": "HIDEKI NAGANUMA",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "2:07",
+    "guide": "Dance guide for LUV CAN SAVE U",
+    "original_name": "LUV CAN SAVE U"
   },
   {
     "name": "SigSig",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 179\nLength: 2:05",
-    "guide": "Dance guide for SigSig"
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 179,
+    "length": "2:05",
+    "guide": "Dance guide for SigSig",
+    "original_name": "SigSig"
   },
   {
     "name": "Special One",
-    "description": "Artist: kors k feat. Suzuyo Miyamoto\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:37",
-    "guide": "Dance guide for Special One"
+    "artist": "kors k feat. Suzuyo Miyamoto",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:37",
+    "guide": "Dance guide for Special One",
+    "original_name": "Special One"
   },
   {
     "name": "Gymnopedie-kors k mix-",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:34",
-    "guide": "Dance guide for Gymnopedie-kors k mix-"
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:34",
+    "guide": "Dance guide for Gymnopedie-kors k mix-",
+    "original_name": "Gymnopedie-kors k mix-"
   },
   {
     "name": "凛として咲く花の如く",
-    "description": "Artist: 紅色リトマス\nAlbum: booklets credit guitar work for 凛として咲く花の如く.\nBPM: 163\nLength: 2:06",
-    "guide": "Dance guide for 凛として咲く花の如く"
+    "artist": "紅色リトマス",
+    "album": "booklets credit guitar work for 凛として咲く花の如く.",
+    "bpm": 163,
+    "length": "2:06",
+    "guide": "Dance guide for 凛として咲く花の如く",
+    "original_name": "凛として咲く花の如く"
   },
   {
     "name": "murmur twins",
-    "description": "Artist: yu_tokiwa feat. djw\nAlbum: version of murmur twins, which has the above variations for its Normal, Hard/Expert, and Real difficulties, respectively.\nBPM: 174\nLength: 2:03",
-    "guide": "Dance guide for murmur twins"
+    "artist": "yu_tokiwa feat. djw",
+    "album": "version of murmur twins, which has the above variations for its Normal, Hard/Expert, and Real difficulties, respectively.",
+    "bpm": 174,
+    "length": "2:03",
+    "guide": "Dance guide for murmur twins",
+    "original_name": "murmur twins"
   },
   {
     "name": "Din Don Dan",
-    "description": "Artist: Ryu☆ feat. Mayumi Morinaga\nAlbum: of the same name, please see Din Don Dan (album).\nBPM: 140\nLength: 1:43",
-    "guide": "Dance guide for Din Don Dan"
+    "artist": "Ryu☆ feat. Mayumi Morinaga",
+    "album": "of the same name, please see Din Don Dan (album).",
+    "bpm": 140,
+    "length": "1:43",
+    "guide": "Dance guide for Din Don Dan",
+    "original_name": "Din Don Dan"
   },
   {
-    "name": "アルストロメリア (walk with you remix)",
-    "description": "Artist: TAG\nAlbum: DANCERUSH STARDOM\nBPM: 148\nLength: 1:59",
-    "guide": "Dance guide for アルストロメリア (walk with you remix)"
+    "name": "アルストロメリア walk with you remix",
+    "artist": "TAG",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 148,
+    "length": "1:59",
+    "guide": "Dance guide for アルストロメリア (walk with you remix)",
+    "original_name": "アルストロメリア (walk with you remix)"
   },
   {
     "name": "エコ爺",
-    "description": "Artist: Y&Co.\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 2:04",
-    "guide": "Dance guide for エコ爺"
+    "artist": "Y&Co.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "2:04",
+    "guide": "Dance guide for エコ爺",
+    "original_name": "エコ爺"
   },
   {
     "name": "さよならトリップ",
-    "description": "Artist: Dor feat. mir\nAlbum: DANCERUSH STARDOM\nBPM: 133\nLength: 1:49",
-    "guide": "Dance guide for さよならトリップ"
+    "artist": "Dor feat. mir",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 133,
+    "length": "1:49",
+    "guide": "Dance guide for さよならトリップ",
+    "original_name": "さよならトリップ"
   },
   {
     "name": "Follow Tomorrow",
-    "description": "Artist: HHH feat. MM feat. ST\nAlbum: BEMANI曲をバンドで演奏してみた.\nBPM: 140\nLength: 1:53",
-    "guide": "Dance guide for Follow Tomorrow"
+    "artist": "HHH feat. MM feat. ST",
+    "album": "BEMANI曲をバンドで演奏してみた.",
+    "bpm": 140,
+    "length": "1:53",
+    "guide": "Dance guide for Follow Tomorrow",
+    "original_name": "Follow Tomorrow"
   },
   {
     "name": "HYPERDRIVE",
-    "description": "Artist: Moe Shop\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:46",
-    "guide": "Dance guide for HYPERDRIVE"
+    "artist": "Moe Shop",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:46",
+    "guide": "Dance guide for HYPERDRIVE",
+    "original_name": "HYPERDRIVE"
   },
   {
     "name": "ピアノ体操第一",
-    "description": "Artist: ノスタルジア演奏協会♪\nAlbum: DANCERUSH STARDOM\nBPM: 144-156\nLength: 2:22",
-    "guide": "Dance guide for ピアノ体操第一"
+    "artist": "ノスタルジア演奏協会♪",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      144,
+      156
+    ],
+    "length": "2:22",
+    "guide": "Dance guide for ピアノ体操第一",
+    "original_name": "ピアノ体操第一"
   },
   {
-    "name": "1-2-3 Jump!",
-    "description": "Artist: まろん feat. Renko\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:56",
-    "guide": "Dance guide for 1-2-3 Jump!"
+    "name": "1-2-3 Jump",
+    "artist": "まろん feat. Renko",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:56",
+    "guide": "Dance guide for 1-2-3 Jump!",
+    "original_name": "1-2-3 Jump!"
   },
   {
-    "name": "野球の遊び方 そしてその歴史 ～決定版～",
-    "description": "Artist: あさき大監督\nAlbum: DANCERUSH STARDOM\nBPM: 141\nLength: 1:51",
-    "guide": "Dance guide for 野球の遊び方 そしてその歴史 ～決定版～"
+    "name": "野球の遊び方 そしてその歴史 決定版",
+    "artist": "あさき大監督",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 141,
+    "length": "1:51",
+    "guide": "Dance guide for 野球の遊び方 そしてその歴史 ～決定版～",
+    "original_name": "野球の遊び方 そしてその歴史 ～決定版～"
   },
   {
     "name": "Mermaid girl",
-    "description": "Artist: Cream puff\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 2:06",
-    "guide": "Dance guide for Mermaid girl"
+    "artist": "Cream puff",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "2:06",
+    "guide": "Dance guide for Mermaid girl",
+    "original_name": "Mermaid girl"
   },
   {
     "name": "O JIYA",
-    "description": "Artist: ASMAT & emi\nAlbum: DANCERUSH STARDOM\nBPM: 151\nLength: 1:34",
-    "guide": "Dance guide for O JIYA"
+    "artist": "ASMAT & emi",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 151,
+    "length": "1:34",
+    "guide": "Dance guide for O JIYA",
+    "original_name": "O JIYA"
   },
   {
     "name": "Keiko my love",
-    "description": "Artist: Jimmy Weckl\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:38",
-    "guide": "Dance guide for Keiko my love"
-  },
-  {
-    "name": "Butterfly",
-    "description": "Artist: kors k feat. Starbitz\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:49",
-    "guide": "Dance guide for Butterfly"
+    "artist": "Jimmy Weckl",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:38",
+    "guide": "Dance guide for Keiko my love",
+    "original_name": "Keiko my love"
   },
   {
     "name": "DAWN OF FALCON",
-    "description": "Artist: L.E.D.-G\nAlbum: DANCERUSH STARDOM\nBPM: 155\nLength: 1:46",
-    "guide": "Dance guide for DAWN OF FALCON"
+    "artist": "L.E.D.-G",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 155,
+    "length": "1:46",
+    "guide": "Dance guide for DAWN OF FALCON",
+    "original_name": "DAWN OF FALCON"
   },
   {
-    "name": "Don't Stop!!",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 129\nLength: 1:53",
-    "guide": "Dance guide for Don't Stop!!"
+    "name": "Dont Stop",
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 129,
+    "length": "1:53",
+    "guide": "Dance guide for Don't Stop!!",
+    "original_name": "Don't Stop!!"
   },
   {
-    "name": "DOWNER & UPPER",
-    "description": "Artist: DJ TOTTO\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:32",
-    "guide": "Dance guide for DOWNER & UPPER"
+    "name": "DOWNER  UPPER",
+    "artist": "DJ TOTTO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:32",
+    "guide": "Dance guide for DOWNER & UPPER",
+    "original_name": "DOWNER & UPPER"
   },
   {
     "name": "Gimme a Big Beat",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 2:06",
-    "guide": "Dance guide for Gimme a Big Beat"
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "2:06",
+    "guide": "Dance guide for Gimme a Big Beat",
+    "original_name": "Gimme a Big Beat"
   },
   {
     "name": "Oppress",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:06",
-    "guide": "Dance guide for Oppress"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:06",
+    "guide": "Dance guide for Oppress",
+    "original_name": "Oppress"
   },
   {
     "name": "Sakura Sunrise",
-    "description": "Artist: Ryu☆\nAlbum: DANCERUSH STARDOM\nBPM: 181\nLength: 1:35",
-    "guide": "Dance guide for Sakura Sunrise"
+    "artist": "Ryu☆",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 181,
+    "length": "1:35",
+    "guide": "Dance guide for Sakura Sunrise",
+    "original_name": "Sakura Sunrise"
   },
   {
     "name": "Wicked",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:44",
-    "guide": "Dance guide for Wicked"
-  },
-  {
-    "name": "Raveology",
-    "description": "Artist: DVBBS & VINAI\nAlbum: Raveology (2014)\nBPM: 128\nLength: 1:40",
-    "guide": "Dance guide for Raveology"
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:44",
+    "guide": "Dance guide for Wicked",
+    "original_name": "Wicked"
   },
   {
     "name": "Robot Loves Smoked-Salmon",
-    "description": "Artist: The Foie-Gras of The Sea\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:39",
-    "guide": "Dance guide for Robot Loves Smoked-Salmon"
-  },
-  {
-    "name": "Raise Your Hands",
-    "description": "Artist: Ummet Ozcan\nAlbum: Raise Your Hands (2014)\nBPM: 128\nLength: 1:33",
-    "guide": "Dance guide for Raise Your Hands"
+    "artist": "The Foie-Gras of The Sea",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:39",
+    "guide": "Dance guide for Robot Loves Smoked-Salmon",
+    "original_name": "Robot Loves Smoked-Salmon"
   },
   {
     "name": "NewAige",
-    "description": "Artist: HuΣeR\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:55",
-    "guide": "Dance guide for NewAige"
-  },
-  {
-    "name": "Spacecats",
-    "description": "Artist: Ummet Ozcan\nAlbum: Spacecats (2016)\nBPM: 128\nLength: 1:43",
-    "guide": "Dance guide for Spacecats"
-  },
-  {
-    "name": "Where's The Party At",
-    "description": "Artist: Mosh 'N' Smash\nAlbum: Where's The Party At (2017)\nBPM: 128-150\nLength: 1:48",
-    "guide": "Dance guide for Where's The Party At"
-  },
-  {
-    "name": "LIT",
-    "description": "Artist: VINAI & Olly James\nAlbum: LIT (2016)\nBPM: 128\nLength: 1:41",
-    "guide": "Dance guide for LIT"
-  },
-  {
-    "name": "Field of Dreams",
-    "description": "Artist: Jon Cole\nAlbum: Field of Dreams (2018)\nBPM: 126\nLength: 1:38",
-    "guide": "Dance guide for Field of Dreams"
-  },
-  {
-    "name": "Handz Up",
-    "description": "Artist: FЯEED\nAlbum: Handz Up (2017)\nBPM: 128\nLength: 1:43",
-    "guide": "Dance guide for Handz Up"
+    "artist": "HuΣeR",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:55",
+    "guide": "Dance guide for NewAige",
+    "original_name": "NewAige"
   },
   {
     "name": "Saturday Night Love -Phunk Disco Mix-",
-    "description": "Artist: Sota Fujimori\nAlbum: and then made playable in any BEMANI game, with almost ten years between the release of SYNTHESIZED and its addition to DANCERUSH STARDOM.\nBPM: 135\nLength: 1:52",
-    "guide": "Dance guide for Saturday Night Love -Phunk Disco Mix-"
-  },
-  {
-    "name": "On The Floor Like",
-    "description": "Artist: Bassjackers & Joe Ghost ft. MOTi\nAlbum: On The Floor Like (2016)\nBPM: 128\nLength: 1:56",
-    "guide": "Dance guide for On The Floor Like"
-  },
-  {
-    "name": "BLOW UP",
-    "description": "Artist: R3DS\nAlbum: BLOW UP (2018)\nBPM: 128\nLength: 1:39",
-    "guide": "Dance guide for BLOW UP"
+    "artist": "Sota Fujimori",
+    "album": "and then made playable in any BEMANI game, with almost ten years between the release of SYNTHESIZED and its addition to DANCERUSH STARDOM.",
+    "bpm": 135,
+    "length": "1:52",
+    "guide": "Dance guide for Saturday Night Love -Phunk Disco Mix-",
+    "original_name": "Saturday Night Love -Phunk Disco Mix-"
   },
   {
     "name": "Nightlife",
-    "description": "Artist: Moe Shop\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:42",
-    "guide": "Dance guide for Nightlife"
+    "artist": "Moe Shop",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:42",
+    "guide": "Dance guide for Nightlife",
+    "original_name": "Nightlife"
   },
   {
     "name": "As I go",
-    "description": "Artist: Akira Complex\nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 1:50",
-    "guide": "Dance guide for As I go"
+    "artist": "Akira Complex",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "1:50",
+    "guide": "Dance guide for As I go",
+    "original_name": "As I go"
   },
   {
     "name": "Auto Click",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 124\nLength: 1:55",
-    "guide": "Dance guide for Auto Click"
+    "artist": "KAN TAKAHIKO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 124,
+    "length": "1:55",
+    "guide": "Dance guide for Auto Click",
+    "original_name": "Auto Click"
   },
   {
     "name": "Chaos of Drum",
-    "description": "Artist: KO3\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:03",
-    "guide": "Dance guide for Chaos of Drum"
+    "artist": "KO3",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:03",
+    "guide": "Dance guide for Chaos of Drum",
+    "original_name": "Chaos of Drum"
   },
   {
-    "name": "C'mon baby",
-    "description": "Artist: Poly feat. phonix\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:36",
-    "guide": "Dance guide for C'mon baby"
+    "name": "Cmon baby",
+    "artist": "Poly feat. phonix",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:36",
+    "guide": "Dance guide for C'mon baby",
+    "original_name": "C'mon baby"
   },
   {
     "name": "Disco Nights",
-    "description": "Artist: Relect\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:37",
-    "guide": "Dance guide for Disco Nights"
-  },
-  {
-    "name": "Playa",
-    "description": "Artist: SlayZ\nAlbum: Playa (2018)\nBPM: 110\nLength: 1:35",
-    "guide": "Dance guide for Playa"
-  },
-  {
-    "name": "Missing You",
-    "description": "Artist: Mesto\nAlbum: Missing You (2018)\nBPM: 128\nLength: 1:26",
-    "guide": "Dance guide for Missing You"
-  },
-  {
-    "name": "Higher",
-    "description": "Artist: Ummet Ozcan x Lucas & Steve\nAlbum: Higher (2017)\nBPM: 128\nLength: 1:40",
-    "guide": "Dance guide for Higher"
+    "artist": "Relect",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:37",
+    "guide": "Dance guide for Disco Nights",
+    "original_name": "Disco Nights"
   },
   {
     "name": "The First Step",
-    "description": "Artist: Yooh\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:58",
-    "guide": "Dance guide for The First Step"
+    "artist": "Yooh",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:58",
+    "guide": "Dance guide for The First Step",
+    "original_name": "The First Step"
   },
   {
-    "name": "Drop It",
-    "description": "Artist: Swanky Tunes\nAlbum: Drop It (2018)\nBPM: 128\nLength: 1:34",
-    "guide": "Dance guide for Drop It"
+    "name": "Do It",
+    "artist": "Swanky Tunes",
+    "album": "Drop It (2018)",
+    "bpm": 128,
+    "length": "1:34",
+    "guide": "Dance guide for Drop It",
+    "original_name": "Drop It"
   },
   {
-    "name": "MOVE! (We Keep It Movin')",
-    "description": "Artist: Jonny Dynamite! feat. Lisa - paint with stars feat. Rio Hiiragi feat. U1-ASAMi\nAlbum: in the MUSIC PLAYER of beatmania IIDX ULTIMATE MOBILE.\nBPM: 142\nLength: 2:07",
-    "guide": "Dance guide for MOVE! (We Keep It Movin')"
+    "name": "MOVE We Keep It Movin",
+    "artist": "Jonny Dynamite! feat. Lisa - paint with stars feat. Rio Hiiragi feat. U1-ASAMi",
+    "album": "in the MUSIC PLAYER of beatmania IIDX ULTIMATE MOBILE.",
+    "bpm": 142,
+    "length": "2:07",
+    "guide": "Dance guide for MOVE! (We Keep It Movin')",
+    "original_name": "MOVE! (We Keep It Movin')"
   },
   {
     "name": "DUAL STRIKER",
-    "description": "Artist: Mayumi Morinaga feat. Fernweh feat. L.E.D. feat. HuΣeR\nAlbum: DANCERUSH STARDOM\nBPM: 185\nLength: 2:04",
-    "guide": "Dance guide for DUAL STRIKER"
+    "artist": "Mayumi Morinaga feat. Fernweh feat. L.E.D. feat. HuΣeR",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 185,
+    "length": "2:04",
+    "guide": "Dance guide for DUAL STRIKER",
+    "original_name": "DUAL STRIKER"
   },
   {
-    "name": "Set Me Free (Hommarju Remix)",
-    "description": "Artist: Hommarju\nAlbum: booklet.\nBPM: 155\nLength: 1:56",
-    "guide": "Dance guide for Set Me Free (Hommarju Remix)"
+    "name": "Set Me Free Hommarju Remix",
+    "artist": "Hommarju",
+    "album": "booklet.",
+    "bpm": 155,
+    "length": "1:56",
+    "guide": "Dance guide for Set Me Free (Hommarju Remix)",
+    "original_name": "Set Me Free (Hommarju Remix)"
   },
   {
     "name": "GHOST MODE",
-    "description": "Artist: lapix\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:43",
-    "guide": "Dance guide for GHOST MODE"
+    "artist": "lapix",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:43",
+    "guide": "Dance guide for GHOST MODE",
+    "original_name": "GHOST MODE"
   },
   {
     "name": "Rejoin",
-    "description": "Artist: HuΣeR feat. PON\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:56",
-    "guide": "Dance guide for Rejoin"
+    "artist": "HuΣeR feat. PON",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:56",
+    "guide": "Dance guide for Rejoin",
+    "original_name": "Rejoin"
   },
   {
     "name": "SUPER SUMMER SALE",
-    "description": "Artist: U1 overground\nAlbum: DANCERUSH STARDOM\nBPM: 155\nLength: 2:04",
-    "guide": "Dance guide for SUPER SUMMER SALE"
+    "artist": "U1 overground",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 155,
+    "length": "2:04",
+    "guide": "Dance guide for SUPER SUMMER SALE",
+    "original_name": "SUPER SUMMER SALE"
   },
   {
     "name": "GHOST KINGDOM",
-    "description": "Artist: 劇団レコード\nAlbum: DANCERUSH STARDOM\nBPM: 118\nLength: 1:49",
-    "guide": "Dance guide for GHOST KINGDOM"
+    "artist": "劇団レコード",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 118,
+    "length": "1:49",
+    "guide": "Dance guide for GHOST KINGDOM",
+    "original_name": "GHOST KINGDOM"
   },
   {
     "name": "Shuffle cats",
-    "description": "Artist: 猫叉Master\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:56",
-    "guide": "Dance guide for Shuffle cats"
+    "artist": "猫叉Master",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:56",
+    "guide": "Dance guide for Shuffle cats",
+    "original_name": "Shuffle cats"
   },
   {
     "name": "S7AGE",
-    "description": "Artist: Zekk\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:40",
-    "guide": "Dance guide for S7AGE"
+    "artist": "Zekk",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:40",
+    "guide": "Dance guide for S7AGE",
+    "original_name": "S7AGE"
   },
   {
     "name": "Thank You Merry Christmas -DANCERUSH Mix-",
-    "description": "Artist: VE feat. NUS\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:55",
-    "guide": "Dance guide for Thank You Merry Christmas -DANCERUSH Mix-"
+    "artist": "VE feat. NUS",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:55",
+    "guide": "Dance guide for Thank You Merry Christmas -DANCERUSH Mix-",
+    "original_name": "Thank You Merry Christmas -DANCERUSH Mix-"
   },
   {
     "name": "Be My Baby",
-    "description": "Artist: nagomu tamaki\nAlbum: DANCERUSH STARDOM\nBPM: 126\nLength: 1:37",
-    "guide": "Dance guide for Be My Baby"
+    "artist": "nagomu tamaki",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 126,
+    "length": "1:37",
+    "guide": "Dance guide for Be My Baby",
+    "original_name": "Be My Baby"
   },
   {
     "name": "Crystarium",
-    "description": "Artist: BlackY\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:46",
-    "guide": "Dance guide for Crystarium"
+    "artist": "BlackY",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:46",
+    "guide": "Dance guide for Crystarium",
+    "original_name": "Crystarium"
   },
   {
     "name": "Nighthiker",
-    "description": "Artist: nana\nAlbum: DANCERUSH STARDOM\nBPM: 112\nLength: 1:48",
-    "guide": "Dance guide for Nighthiker"
+    "artist": "nana",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 112,
+    "length": "1:48",
+    "guide": "Dance guide for Nighthiker",
+    "original_name": "Nighthiker"
   },
   {
     "name": "Get On The Floor",
-    "description": "Artist: RoughSketch\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:49",
-    "guide": "Dance guide for Get On The Floor"
+    "artist": "RoughSketch",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:49",
+    "guide": "Dance guide for Get On The Floor",
+    "original_name": "Get On The Floor"
   },
   {
     "name": "Luminous Pajama",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:42",
-    "guide": "Dance guide for Luminous Pajama"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:42",
+    "guide": "Dance guide for Luminous Pajama",
+    "original_name": "Luminous Pajama"
   },
   {
     "name": "朧",
-    "description": "Artist: HHH feat. MM feat. ST\nAlbum: production was nearly finished, there was a time when I wondered if he was burned out, but he wasn't that at all, rather, he was so motivated that he bought replacement glasses.\nBPM: 149\nLength: 2:01",
-    "guide": "Dance guide for 朧"
+    "artist": "HHH feat. MM feat. ST",
+    "album": "production was nearly finished, there was a time when I wondered if he was burned out, but he wasn't that at all, rather, he was so motivated that he bought replacement glasses.",
+    "bpm": 149,
+    "length": "2:01",
+    "guide": "Dance guide for 朧",
+    "original_name": "朧"
   },
   {
     "name": "SHINOBI",
-    "description": "Artist: Relect\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:37",
-    "guide": "Dance guide for SHINOBI"
+    "artist": "Relect",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:37",
+    "guide": "Dance guide for SHINOBI",
+    "original_name": "SHINOBI"
   },
   {
     "name": "MUTSUKI",
-    "description": "Artist: KO3\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:57",
-    "guide": "Dance guide for MUTSUKI"
+    "artist": "KO3",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:57",
+    "guide": "Dance guide for MUTSUKI",
+    "original_name": "MUTSUKI"
   },
   {
     "name": "Nocturnus",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 108\nLength: 1:52",
-    "guide": "Dance guide for Nocturnus"
+    "artist": "KAN TAKAHIKO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 108,
+    "length": "1:52",
+    "guide": "Dance guide for Nocturnus",
+    "original_name": "Nocturnus"
   },
   {
     "name": "Broadway Walk",
-    "description": "Artist: Dirty Androids\nAlbum: DANCERUSH STARDOM\nBPM: 117\nLength: 1:43",
-    "guide": "Dance guide for Broadway Walk"
+    "artist": "Dirty Androids",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 117,
+    "length": "1:43",
+    "guide": "Dance guide for Broadway Walk",
+    "original_name": "Broadway Walk"
   },
   {
     "name": "Heat Up The Dancefloor",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 2:11",
-    "guide": "Dance guide for Heat Up The Dancefloor"
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "2:11",
+    "guide": "Dance guide for Heat Up The Dancefloor",
+    "original_name": "Heat Up The Dancefloor"
   },
   {
     "name": "Cyber Devotion",
-    "description": "Artist: ARM\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 2:02",
-    "guide": "Dance guide for Cyber Devotion"
+    "artist": "ARM",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "2:02",
+    "guide": "Dance guide for Cyber Devotion",
+    "original_name": "Cyber Devotion"
   },
   {
     "name": "A Legend Is Born",
-    "description": "Artist: RoughSketch\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:55",
-    "guide": "Dance guide for A Legend Is Born"
+    "artist": "RoughSketch",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:55",
+    "guide": "Dance guide for A Legend Is Born",
+    "original_name": "A Legend Is Born"
   },
   {
     "name": "BONE BORN",
-    "description": "Artist: MARON\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:57",
-    "guide": "Dance guide for BONE BORN"
+    "artist": "MARON",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:57",
+    "guide": "Dance guide for BONE BORN",
+    "original_name": "BONE BORN"
   },
   {
     "name": "Polar Night",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 118\nLength: 2:06",
-    "guide": "Dance guide for Polar Night"
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 118,
+    "length": "2:06",
+    "guide": "Dance guide for Polar Night",
+    "original_name": "Polar Night"
   },
   {
     "name": "HoneyComb",
-    "description": "Artist: Hylen\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:44",
-    "guide": "Dance guide for HoneyComb"
+    "artist": "Hylen",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:44",
+    "guide": "Dance guide for HoneyComb",
+    "original_name": "HoneyComb"
   },
   {
     "name": "Waiting for you",
-    "description": "Artist: Soda Sphere\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:53",
-    "guide": "Dance guide for Waiting for you"
+    "artist": "Soda Sphere",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:53",
+    "guide": "Dance guide for Waiting for you",
+    "original_name": "Waiting for you"
   },
   {
-    "name": "Feelin' Good",
-    "description": "Artist: DJ.DAI\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:45",
-    "guide": "Dance guide for Feelin' Good"
+    "name": "Feelin Good",
+    "artist": "DJ.DAI",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:45",
+    "guide": "Dance guide for Feelin' Good",
+    "original_name": "Feelin' Good"
   },
   {
     "name": "The Second Summer",
-    "description": "Artist: rira\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:58",
-    "guide": "Dance guide for The Second Summer"
+    "artist": "rira",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:58",
+    "guide": "Dance guide for The Second Summer",
+    "original_name": "The Second Summer"
   },
   {
-    "name": "オネガイ・ディスコ・ミュージック",
-    "description": "Artist: 星野奏子 feat. uno\nAlbum: DANCERUSH STARDOM\nBPM: 124\nLength: 1:50",
-    "guide": "Dance guide for オネガイ・ディスコ・ミュージック"
+    "name": "オネガイディスコミュージック",
+    "artist": "星野奏子 feat. uno",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 124,
+    "length": "1:50",
+    "guide": "Dance guide for オネガイ・ディスコ・ミュージック",
+    "original_name": "オネガイ・ディスコ・ミュージック"
   },
   {
     "name": "HARD MODE",
-    "description": "Artist: NATSUMI\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:56",
-    "guide": "Dance guide for HARD MODE"
+    "artist": "NATSUMI",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:56",
+    "guide": "Dance guide for HARD MODE",
+    "original_name": "HARD MODE"
   },
   {
-    "name": "Garuda (Hommarju Remix)",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 2:08",
-    "guide": "Dance guide for Garuda (Hommarju Remix)"
+    "name": "Garuda Hommarju Remix",
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "2:08",
+    "guide": "Dance guide for Garuda (Hommarju Remix)",
+    "original_name": "Garuda (Hommarju Remix)"
   },
   {
-    "name": "Forgetting Machine (RoughSketch Remix)",
-    "description": "Artist: RoughSketch\nAlbum: DANCERUSH STARDOM\nBPM: 155\nLength: 1:52",
-    "guide": "Dance guide for Forgetting Machine (RoughSketch Remix)"
+    "name": "Forgetting Machine RoughSketch Remix",
+    "artist": "RoughSketch",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 155,
+    "length": "1:52",
+    "guide": "Dance guide for Forgetting Machine (RoughSketch Remix)",
+    "original_name": "Forgetting Machine (RoughSketch Remix)"
   },
   {
     "name": "DANCE ALL NIGHT",
-    "description": "Artist: Sota Fujimori\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:57",
-    "guide": "Dance guide for DANCE ALL NIGHT"
+    "artist": "Sota Fujimori",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:57",
+    "guide": "Dance guide for DANCE ALL NIGHT",
+    "original_name": "DANCE ALL NIGHT"
   },
   {
     "name": "Insomniac Nights",
-    "description": "Artist: Relect\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:55",
-    "guide": "Dance guide for Insomniac Nights"
+    "artist": "Relect",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:55",
+    "guide": "Dance guide for Insomniac Nights",
+    "original_name": "Insomniac Nights"
   },
   {
     "name": "Bloody Bounce",
-    "description": "Artist: Alicemetix\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:52",
-    "guide": "Dance guide for Bloody Bounce"
+    "artist": "Alicemetix",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:52",
+    "guide": "Dance guide for Bloody Bounce",
+    "original_name": "Bloody Bounce"
   },
   {
     "name": "Next Stage 2022",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 133\nLength: 2:08",
-    "guide": "Dance guide for Next Stage 2022"
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 133,
+    "length": "2:08",
+    "guide": "Dance guide for Next Stage 2022",
+    "original_name": "Next Stage 2022"
   },
   {
     "name": "Hello World",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:54",
-    "guide": "Dance guide for Hello World"
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:54",
+    "guide": "Dance guide for Hello World",
+    "original_name": "Hello World"
   },
   {
     "name": "Midnight Starlight",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 123\nLength: 2:01",
-    "guide": "Dance guide for Midnight Starlight"
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 123,
+    "length": "2:01",
+    "guide": "Dance guide for Midnight Starlight",
+    "original_name": "Midnight Starlight"
   },
   {
     "name": "Starlight Parade",
-    "description": "Artist: ARM feat. Renko\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 2:07",
-    "guide": "Dance guide for Starlight Parade"
+    "artist": "ARM feat. Renko",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "2:07",
+    "guide": "Dance guide for Starlight Parade",
+    "original_name": "Starlight Parade"
   },
   {
     "name": "You You You",
-    "description": "Artist: D.watt\nAlbum: DANCERUSH STARDOM\nBPM: 146\nLength: 1:45",
-    "guide": "Dance guide for You You You"
+    "artist": "D.watt",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 146,
+    "length": "1:45",
+    "guide": "Dance guide for You You You",
+    "original_name": "You You You"
   },
   {
-    "name": "Prettiful!",
-    "description": "Artist: BlackY\nAlbum: DANCERUSH STARDOM\nBPM: 129\nLength: 1:55",
-    "guide": "Dance guide for Prettiful!"
+    "name": "Prettiful",
+    "artist": "BlackY",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 129,
+    "length": "1:55",
+    "guide": "Dance guide for Prettiful!",
+    "original_name": "Prettiful!"
   },
   {
     "name": "Anthurium",
-    "description": "Artist: BlackY feat. Risa Yuzuki\nAlbum: DANCERUSH STARDOM\nBPM: 142\nLength: 1:51",
-    "guide": "Dance guide for Anthurium"
+    "artist": "BlackY feat. Risa Yuzuki",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 142,
+    "length": "1:51",
+    "guide": "Dance guide for Anthurium",
+    "original_name": "Anthurium"
   },
   {
-    "name": "PARTY ALL NIGHT(DJ KEN-BOW MIX)",
-    "description": "Artist: HiBiKi\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:56",
-    "guide": "Dance guide for PARTY ALL NIGHT(DJ KEN-BOW MIX)"
+    "name": "PARTY ALL NIGHTDJ KEN-BOW MIX",
+    "artist": "HiBiKi",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:56",
+    "guide": "Dance guide for PARTY ALL NIGHT(DJ KEN-BOW MIX)",
+    "original_name": "PARTY ALL NIGHT(DJ KEN-BOW MIX)"
   },
   {
     "name": "Get On Da Floor",
-    "description": "Artist: DJ Shimamura\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:49",
-    "guide": "Dance guide for Get On Da Floor"
+    "artist": "DJ Shimamura",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:49",
+    "guide": "Dance guide for Get On Da Floor",
+    "original_name": "Get On Da Floor"
   },
   {
-    "name": "Yuni's Nocturnal Days",
-    "description": "Artist: かめりあ\nAlbum: DANCERUSH STARDOM\nBPM: 153\nLength: 1:58",
-    "guide": "Dance guide for Yuni's Nocturnal Days"
+    "name": "Yunis Nocturnal Days",
+    "artist": "かめりあ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 153,
+    "length": "1:58",
+    "guide": "Dance guide for Yuni's Nocturnal Days",
+    "original_name": "Yuni's Nocturnal Days"
   },
   {
     "name": "Ark",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 145\nLength: 2:00",
-    "guide": "Dance guide for Ark"
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 145,
+    "length": "2:00",
+    "guide": "Dance guide for Ark",
+    "original_name": "Ark"
   },
   {
     "name": "Passion",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 105-120\nLength: 2:03",
-    "guide": "Dance guide for Passion"
+    "artist": "KAN TAKAHIKO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      105,
+      120
+    ],
+    "length": "2:03",
+    "guide": "Dance guide for Passion",
+    "original_name": "Passion"
   },
   {
     "name": "Blue Sky",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 142\nLength: 1:54",
-    "guide": "Dance guide for Blue Sky"
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 142,
+    "length": "1:54",
+    "guide": "Dance guide for Blue Sky",
+    "original_name": "Blue Sky"
   },
   {
     "name": "Mouse Music",
-    "description": "Artist: uno\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:49",
-    "guide": "Dance guide for Mouse Music"
+    "artist": "uno",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:49",
+    "guide": "Dance guide for Mouse Music",
+    "original_name": "Mouse Music"
   },
   {
     "name": "Last Summer",
-    "description": "Artist: BEMANI Sound Team \"Monolith vs. Nautilus\"\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:56",
-    "guide": "Dance guide for Last Summer"
+    "artist": "BEMANI Sound Team \"Monolith vs. Nautilus\"",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:56",
+    "guide": "Dance guide for Last Summer",
+    "original_name": "Last Summer"
   },
   {
     "name": "Barbless Ego",
-    "description": "Artist: MAD CHILD\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 2:07",
-    "guide": "Dance guide for Barbless Ego"
+    "artist": "MAD CHILD",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "2:07",
+    "guide": "Dance guide for Barbless Ego",
+    "original_name": "Barbless Ego"
   },
   {
     "name": "Crazy Control",
-    "description": "Artist: D-crew feat. VAL TIATIA\nAlbum: DANCERUSH STARDOM\nBPM: 105\nLength: 1:39",
-    "guide": "Dance guide for Crazy Control"
+    "artist": "D-crew feat. VAL TIATIA",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 105,
+    "length": "1:39",
+    "guide": "Dance guide for Crazy Control",
+    "original_name": "Crazy Control"
   },
   {
     "name": "aleatrik",
-    "description": "Artist: nc ft. NRGFactory\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:57",
-    "guide": "Dance guide for aleatrik"
+    "artist": "nc ft. NRGFactory",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:57",
+    "guide": "Dance guide for aleatrik",
+    "original_name": "aleatrik"
   },
   {
     "name": "Vermilion",
-    "description": "Artist: Remo-con\nAlbum: DANCERUSH STARDOM\nBPM: 143\nLength: 1:35",
-    "guide": "Dance guide for Vermilion"
+    "artist": "Remo-con",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 143,
+    "length": "1:35",
+    "guide": "Dance guide for Vermilion",
+    "original_name": "Vermilion"
   },
   {
     "name": "Town Walk",
-    "description": "Artist: Carpainter\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:01",
-    "guide": "Dance guide for Town Walk"
-  },
-  {
-    "name": "Perfect Resonance",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:56",
-    "guide": "Dance guide for Perfect Resonance"
+    "artist": "Carpainter",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:01",
+    "guide": "Dance guide for Town Walk",
+    "original_name": "Town Walk"
   },
   {
     "name": "FIRE FIRE",
-    "description": "Artist: StripE\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 2:07",
-    "guide": "Dance guide for FIRE FIRE"
+    "artist": "StripE",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "2:07",
+    "guide": "Dance guide for FIRE FIRE",
+    "original_name": "FIRE FIRE"
   },
   {
-    "name": "FLOWER (STARDOM Remix)",
-    "description": "Artist: DJ TOTTO\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:42",
-    "guide": "Dance guide for FLOWER (STARDOM Remix)"
+    "name": "FLOWER STARDOM Remix",
+    "artist": "DJ TOTTO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:42",
+    "guide": "Dance guide for FLOWER (STARDOM Remix)",
+    "original_name": "FLOWER (STARDOM Remix)"
   },
   {
     "name": "Impress",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:34",
-    "guide": "Dance guide for Impress"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:34",
+    "guide": "Dance guide for Impress",
+    "original_name": "Impress"
   },
   {
     "name": "RISING FIRE HAWK",
-    "description": "Artist: L.E.D.-G\nAlbum: DANCERUSH STARDOM\nBPM: 157\nLength: 1:55",
-    "guide": "Dance guide for RISING FIRE HAWK"
+    "artist": "L.E.D.-G",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 157,
+    "length": "1:55",
+    "guide": "Dance guide for RISING FIRE HAWK",
+    "original_name": "RISING FIRE HAWK"
   },
   {
     "name": "Midnight Amaretto",
-    "description": "Artist: かめりあ\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:45",
-    "guide": "Dance guide for Midnight Amaretto"
+    "artist": "かめりあ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:45",
+    "guide": "Dance guide for Midnight Amaretto",
+    "original_name": "Midnight Amaretto"
   },
   {
-    "name": "THE SAFARI (STARDOM Remix)",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 134\nLength: 1:47",
-    "guide": "Dance guide for THE SAFARI (STARDOM Remix)"
-  },
-  {
-    "name": "DUB I DUB",
-    "description": "Artist: kors k feat. Starbitz\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:53",
-    "guide": "Dance guide for DUB I DUB"
+    "name": "THE SAFARI STARDOM Remix",
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 134,
+    "length": "1:47",
+    "guide": "Dance guide for THE SAFARI (STARDOM Remix)",
+    "original_name": "THE SAFARI (STARDOM Remix)"
   },
   {
     "name": "DANCERUSH STARDOM ANTHEM",
-    "description": "Artist: kors k feat. 福島蘭世\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 2:02",
-    "guide": "Dance guide for DANCERUSH STARDOM ANTHEM"
+    "artist": "kors k feat. 福島蘭世",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "2:02",
+    "guide": "Dance guide for DANCERUSH STARDOM ANTHEM",
+    "original_name": "DANCERUSH STARDOM ANTHEM"
   },
   {
     "name": "take me higher",
-    "description": "Artist: KOTONOHOUSE\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:53",
-    "guide": "Dance guide for take me higher"
+    "artist": "KOTONOHOUSE",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:53",
+    "guide": "Dance guide for take me higher",
+    "original_name": "take me higher"
   },
   {
-    "name": "BEYOND THE EARTH (STARDOM Remix)",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 133\nLength: 2:10",
-    "guide": "Dance guide for BEYOND THE EARTH (STARDOM Remix)"
+    "name": "BEYOND THE EARTH STARDOM Remix",
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 133,
+    "length": "2:10",
+    "guide": "Dance guide for BEYOND THE EARTH (STARDOM Remix)",
+    "original_name": "BEYOND THE EARTH (STARDOM Remix)"
   },
   {
-    "name": "灼熱Beach Side Bunny (STARDOM Remix)",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:37",
-    "guide": "Dance guide for 灼熱Beach Side Bunny (STARDOM Remix)"
+    "name": "灼熱Beach Side Bunny STARDOM Remix",
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:37",
+    "guide": "Dance guide for 灼熱Beach Side Bunny (STARDOM Remix)",
+    "original_name": "灼熱Beach Side Bunny (STARDOM Remix)"
   },
   {
     "name": "JOK3R",
-    "description": "Artist: Yuta Imai\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:59",
-    "guide": "Dance guide for JOK3R"
+    "artist": "Yuta Imai",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:59",
+    "guide": "Dance guide for JOK3R",
+    "original_name": "JOK3R"
   },
   {
     "name": "Undercover",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 2:05",
-    "guide": "Dance guide for Undercover"
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "2:05",
+    "guide": "Dance guide for Undercover",
+    "original_name": "Undercover"
   },
   {
     "name": "MY NAME IS",
-    "description": "Artist: STUDIO MOTTIE\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:46",
-    "guide": "Dance guide for MY NAME IS"
+    "artist": "STUDIO MOTTIE",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:46",
+    "guide": "Dance guide for MY NAME IS",
+    "original_name": "MY NAME IS"
   },
   {
     "name": "Midland Mainline",
-    "description": "Artist: Genick\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:42",
-    "guide": "Dance guide for Midland Mainline"
+    "artist": "Genick",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:42",
+    "guide": "Dance guide for Midland Mainline",
+    "original_name": "Midland Mainline"
   },
   {
     "name": "Roughneck Disco",
-    "description": "Artist: Itchy feat. Scratchy\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:55",
-    "guide": "Dance guide for Roughneck Disco"
+    "artist": "Itchy feat. Scratchy",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:55",
+    "guide": "Dance guide for Roughneck Disco",
+    "original_name": "Roughneck Disco"
   },
   {
     "name": "Villains",
-    "description": "Artist: RoughSketch\nAlbum: DANCERUSH STARDOM\nBPM: 155\nLength: 1:50",
-    "guide": "Dance guide for Villains"
+    "artist": "RoughSketch",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 155,
+    "length": "1:50",
+    "guide": "Dance guide for Villains",
+    "original_name": "Villains"
   },
   {
     "name": "PRANK",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:35",
-    "guide": "Dance guide for PRANK"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:35",
+    "guide": "Dance guide for PRANK",
+    "original_name": "PRANK"
   },
   {
-    "name": "Don't Rush but Dance Rush",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 2:08",
-    "guide": "Dance guide for Don't Rush but Dance Rush"
+    "name": "Dont Rush but Dance Rush",
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "2:08",
+    "guide": "Dance guide for Don't Rush but Dance Rush",
+    "original_name": "Don't Rush but Dance Rush"
   },
   {
     "name": "My Time",
-    "description": "Artist: RiraN\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:54",
-    "guide": "Dance guide for My Time"
+    "artist": "RiraN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:54",
+    "guide": "Dance guide for My Time",
+    "original_name": "My Time"
   },
   {
     "name": "Ch4nge M4 Life",
-    "description": "Artist: LADY'S ONLY\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:46",
-    "guide": "Dance guide for Ch4nge M4 Life"
+    "artist": "LADY'S ONLY",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:46",
+    "guide": "Dance guide for Ch4nge M4 Life",
+    "original_name": "Ch4nge M4 Life"
   },
   {
     "name": "Synaptic",
-    "description": "Artist: 2ToneDisco\nAlbum: DANCERUSH STARDOM\nBPM: 160\nLength: 1:51",
-    "guide": "Dance guide for Synaptic"
+    "artist": "2ToneDisco",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 160,
+    "length": "1:51",
+    "guide": "Dance guide for Synaptic",
+    "original_name": "Synaptic"
   },
   {
     "name": "Official Bootleg",
-    "description": "Artist: Blacklolita\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:46",
-    "guide": "Dance guide for Official Bootleg"
+    "artist": "Blacklolita",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:46",
+    "guide": "Dance guide for Official Bootleg",
+    "original_name": "Official Bootleg"
   },
   {
     "name": "She Shines Under The Mirror Ball",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:41",
-    "guide": "Dance guide for She Shines Under The Mirror Ball"
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:41",
+    "guide": "Dance guide for She Shines Under The Mirror Ball",
+    "original_name": "She Shines Under The Mirror Ball"
   },
   {
     "name": "Warpstep",
-    "description": "Artist: DJ Shimamura\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:56",
-    "guide": "Dance guide for Warpstep"
+    "artist": "DJ Shimamura",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "1:56",
+    "guide": "Dance guide for Warpstep",
+    "original_name": "Warpstep"
   },
   {
-    "name": "†渚の小悪魔ラヴリィ～レイディオ† (STARDOM Remix)",
-    "description": "Artist: July 18th, 2019\nAlbum: DANCERUSH STARDOM\nBPM: 107\nLength: 1:51",
-    "guide": "Dance guide for †渚の小悪魔ラヴリィ～レイディオ† (STARDOM Remix)"
+    "name": "渚の小悪魔ラヴリィレイディオ STARDOM Remix",
+    "artist": "July 18th, 2019",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 107,
+    "length": "1:51",
+    "guide": "Dance guide for †渚の小悪魔ラヴリィ～レイディオ† (STARDOM Remix)",
+    "original_name": "†渚の小悪魔ラヴリィ～レイディオ† (STARDOM Remix)"
   },
   {
     "name": "Majestic",
-    "description": "Artist: July 31st, 2019\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:40",
-    "guide": "Dance guide for Majestic"
+    "artist": "July 31st, 2019",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "1:40",
+    "guide": "Dance guide for Majestic",
+    "original_name": "Majestic"
   },
   {
     "name": "Mandrake",
-    "description": "Artist: September 2nd, 2019\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:40",
-    "guide": "Dance guide for Mandrake"
-  },
-  {
-    "name": "All SPARK FESTIVAL 2019 songs",
-    "description": "Artist: July 29th, 2020\nAlbum: DANCERUSH STARDOM\nBPM: Unknown\nLength: Unknown",
-    "guide": "Dance guide for All SPARK FESTIVAL 2019 songs"
+    "artist": "September 2nd, 2019",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:40",
+    "guide": "Dance guide for Mandrake",
+    "original_name": "Mandrake"
   },
   {
     "name": "Crazy For You",
-    "description": "Artist: September 1st, 2021\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:58",
-    "guide": "Dance guide for Crazy For You"
+    "artist": "September 1st, 2021",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:58",
+    "guide": "Dance guide for Crazy For You",
+    "original_name": "Crazy For You"
   },
   {
     "name": "I Like To BOUNCE",
-    "description": "Artist: February 2nd, 2022\nAlbum: DANCERUSH STARDOM\nBPM: 134\nLength: 1:59",
-    "guide": "Dance guide for I Like To BOUNCE"
+    "artist": "February 2nd, 2022",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 134,
+    "length": "1:59",
+    "guide": "Dance guide for I Like To BOUNCE",
+    "original_name": "I Like To BOUNCE"
   },
   {
     "name": "Let Me See Your Dance",
-    "description": "Artist: August 31st, 2022\nAlbum: in beatmania IIDX ULTIMATE MOBILE's MUSIC PLAYER, Let Me See Your Dance's artist is written as kors k vs Bemani Sound Team \"SYUNN\". This is not yet corrected.\nBPM: 150\nLength: 2:02",
-    "guide": "Dance guide for Let Me See Your Dance"
+    "artist": "August 31st, 2022",
+    "album": "in beatmania IIDX ULTIMATE MOBILE's MUSIC PLAYER, Let Me See Your Dance's artist is written as kors k vs Bemani Sound Team \"SYUNN\". This is not yet corrected.",
+    "bpm": 150,
+    "length": "2:02",
+    "guide": "Dance guide for Let Me See Your Dance",
+    "original_name": "Let Me See Your Dance"
   },
   {
-    "name": "The GameHacker (Sampled Crazy Shuffle)",
-    "description": "Artist: February 8th, 2023\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:59",
-    "guide": "Dance guide for The GameHacker (Sampled Crazy Shuffle)"
+    "name": "The GameHacker Sampled Crazy Shuffle",
+    "artist": "February 8th, 2023",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:59",
+    "guide": "Dance guide for The GameHacker (Sampled Crazy Shuffle)",
+    "original_name": "The GameHacker (Sampled Crazy Shuffle)"
   },
   {
     "name": "Make That Body",
-    "description": "Artist: August 30th, 2023\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 2:08",
-    "guide": "Dance guide for Make That Body"
+    "artist": "August 30th, 2023",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "2:08",
+    "guide": "Dance guide for Make That Body",
+    "original_name": "Make That Body"
   },
   {
     "name": "Lose Control",
-    "description": "Artist: February 7th, 2024\nAlbum: DANCERUSH STARDOM\nBPM: 142\nLength: 1:52",
-    "guide": "Dance guide for Lose Control"
-  },
-  {
-    "name": "Ride or Die",
-    "description": "Artist: August 28th, 2024\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:59",
-    "guide": "Dance guide for Ride or Die"
+    "artist": "February 7th, 2024",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 142,
+    "length": "1:52",
+    "guide": "Dance guide for Lose Control",
+    "original_name": "Lose Control"
   },
   {
     "name": "Rushiest Rush",
-    "description": "Artist: February 5th, 2025\nAlbum: DANCERUSH STARDOM\nBPM: 110-145\nLength: 2:03",
-    "guide": "Dance guide for Rushiest Rush"
+    "artist": "February 5th, 2025",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      110,
+      145
+    ],
+    "length": "2:03",
+    "guide": "Dance guide for Rushiest Rush",
+    "original_name": "Rushiest Rush"
   },
   {
     "name": "Summery",
-    "description": "Artist: KO3\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:52",
-    "guide": "Dance guide for Summery"
+    "artist": "KO3",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "1:52",
+    "guide": "Dance guide for Summery",
+    "original_name": "Summery"
   },
   {
     "name": "Deep Vibes",
-    "description": "Artist: Carpainter\nAlbum: DANCERUSH STARDOM\nBPM: 124\nLength: 1:31",
-    "guide": "Dance guide for Deep Vibes"
+    "artist": "Carpainter",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 124,
+    "length": "1:31",
+    "guide": "Dance guide for Deep Vibes",
+    "original_name": "Deep Vibes"
   },
   {
     "name": "HighBALL",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:35",
-    "guide": "Dance guide for HighBALL"
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:35",
+    "guide": "Dance guide for HighBALL",
+    "original_name": "HighBALL"
   },
   {
     "name": "Dual Bladez",
-    "description": "Artist: おもしろ三国志\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:49",
-    "guide": "Dance guide for Dual Bladez"
+    "artist": "おもしろ三国志",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:49",
+    "guide": "Dance guide for Dual Bladez",
+    "original_name": "Dual Bladez"
   },
   {
-    "name": "DO YOU WANNA PARTY!!(DJ KEN-BOW MIX)",
-    "description": "Artist: HiBiKi\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:35",
-    "guide": "Dance guide for DO YOU WANNA PARTY!!(DJ KEN-BOW MIX)"
+    "name": "DO YOU WANNA PARTYDJ KEN-BOW MIX",
+    "artist": "HiBiKi",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:35",
+    "guide": "Dance guide for DO YOU WANNA PARTY!!(DJ KEN-BOW MIX)",
+    "original_name": "DO YOU WANNA PARTY!!(DJ KEN-BOW MIX)"
   },
   {
     "name": "Jalebi",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:34",
-    "guide": "Dance guide for Jalebi"
+    "artist": "KAN TAKAHIKO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:34",
+    "guide": "Dance guide for Jalebi",
+    "original_name": "Jalebi"
   },
   {
     "name": "Raw Crawler",
-    "description": "Artist: Masayoshi Iimori\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:36",
-    "guide": "Dance guide for Raw Crawler"
+    "artist": "Masayoshi Iimori",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:36",
+    "guide": "Dance guide for Raw Crawler",
+    "original_name": "Raw Crawler"
   },
   {
     "name": "Bad Boy Birdwatch",
-    "description": "Artist: Hyper feat. Juice\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:36",
-    "guide": "Dance guide for Bad Boy Birdwatch"
+    "artist": "Hyper feat. Juice",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:36",
+    "guide": "Dance guide for Bad Boy Birdwatch",
+    "original_name": "Bad Boy Birdwatch"
   },
   {
     "name": "Garuda",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 160\nLength: 1:44",
-    "guide": "Dance guide for Garuda"
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 160,
+    "length": "1:44",
+    "guide": "Dance guide for Garuda",
+    "original_name": "Garuda"
   },
   {
     "name": "Memories",
-    "description": "Artist: CHEAP feat. CREAM\nAlbum: DANCERUSH STARDOM\nBPM: 112\nLength: 1:51",
-    "guide": "Dance guide for Memories"
+    "artist": "CHEAP feat. CREAM",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 112,
+    "length": "1:51",
+    "guide": "Dance guide for Memories",
+    "original_name": "Memories"
   },
   {
     "name": "Flying soda",
-    "description": "Artist: 猫叉Master feat. 林ももこ\nAlbum: DANCERUSH STARDOM\nBPM: 106\nLength: 2:00",
-    "guide": "Dance guide for Flying soda"
+    "artist": "猫叉Master feat. 林ももこ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 106,
+    "length": "2:00",
+    "guide": "Dance guide for Flying soda",
+    "original_name": "Flying soda"
   },
   {
     "name": "Fire Spirit",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:52",
-    "guide": "Dance guide for Fire Spirit"
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:52",
+    "guide": "Dance guide for Fire Spirit",
+    "original_name": "Fire Spirit"
   },
   {
-    "name": "Night & Day",
-    "description": "Artist: TANUKI\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:50",
-    "guide": "Dance guide for Night & Day"
+    "name": "Night  Day",
+    "artist": "TANUKI",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "1:50",
+    "guide": "Dance guide for Night & Day",
+    "original_name": "Night & Day"
   },
   {
-    "name": "Wowie Zowie!",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:48",
-    "guide": "Dance guide for Wowie Zowie!"
+    "name": "Wowie Zowie",
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:48",
+    "guide": "Dance guide for Wowie Zowie!",
+    "original_name": "Wowie Zowie!"
   },
   {
     "name": "Twinkle",
-    "description": "Artist: Aiobahn\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:40",
-    "guide": "Dance guide for Twinkle"
+    "artist": "Aiobahn",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:40",
+    "guide": "Dance guide for Twinkle",
+    "original_name": "Twinkle"
   },
   {
     "name": "RAVELINE ATTACK",
-    "description": "Artist: hara\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:53",
-    "guide": "Dance guide for RAVELINE ATTACK"
+    "artist": "hara",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:53",
+    "guide": "Dance guide for RAVELINE ATTACK",
+    "original_name": "RAVELINE ATTACK"
   },
   {
     "name": "Switch",
-    "description": "Artist: Dubscribe\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:54",
-    "guide": "Dance guide for Switch"
+    "artist": "Dubscribe",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:54",
+    "guide": "Dance guide for Switch",
+    "original_name": "Switch"
   },
   {
     "name": "Set Me Free",
-    "description": "Artist: kors k feat. L.E.D.\nAlbum: DANCERUSH STARDOM\nBPM: 152\nLength: 1:59",
-    "guide": "Dance guide for Set Me Free"
+    "artist": "kors k feat. L.E.D.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 152,
+    "length": "1:59",
+    "guide": "Dance guide for Set Me Free",
+    "original_name": "Set Me Free"
   },
   {
     "name": "Like This",
-    "description": "Artist: android52\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:51",
-    "guide": "Dance guide for Like This"
+    "artist": "android52",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:51",
+    "guide": "Dance guide for Like This",
+    "original_name": "Like This"
   },
   {
     "name": "Dive in Blue",
-    "description": "Artist: BlackY\nAlbum: DANCERUSH STARDOM\nBPM: 133\nLength: 1:54",
-    "guide": "Dance guide for Dive in Blue"
+    "artist": "BlackY",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 133,
+    "length": "1:54",
+    "guide": "Dance guide for Dive in Blue",
+    "original_name": "Dive in Blue"
   },
   {
     "name": "Shamshir",
-    "description": "Artist: Blacklolita\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:58",
-    "guide": "Dance guide for Shamshir"
+    "artist": "Blacklolita",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:58",
+    "guide": "Dance guide for Shamshir",
+    "original_name": "Shamshir"
   },
   {
-    "name": "Act Now!",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 157\nLength: 1:42",
-    "guide": "Dance guide for Act Now!"
+    "name": "Act Now",
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 157,
+    "length": "1:42",
+    "guide": "Dance guide for Act Now!",
+    "original_name": "Act Now!"
   },
   {
-    "name": "Don't Speak",
-    "description": "Artist: PRI feat. DASK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:53",
-    "guide": "Dance guide for Don't Speak"
+    "name": "Dont Speak",
+    "artist": "PRI feat. DASK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:53",
+    "guide": "Dance guide for Don't Speak",
+    "original_name": "Don't Speak"
   },
   {
     "name": "Touch Me",
-    "description": "Artist: C-Show\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:48",
-    "guide": "Dance guide for Touch Me"
+    "artist": "C-Show",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:48",
+    "guide": "Dance guide for Touch Me",
+    "original_name": "Touch Me"
   },
   {
     "name": "Meltdown",
-    "description": "Artist: G Blazen\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:00",
-    "guide": "Dance guide for Meltdown"
+    "artist": "G Blazen",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:00",
+    "guide": "Dance guide for Meltdown",
+    "original_name": "Meltdown"
   },
   {
     "name": "UCHU",
-    "description": "Artist: Ken Plus Ichiro\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:45",
-    "guide": "Dance guide for UCHU"
+    "artist": "Ken Plus Ichiro",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:45",
+    "guide": "Dance guide for UCHU",
+    "original_name": "UCHU"
   },
   {
-    "name": "Sunrise (feat. LEO & Viola)",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:05",
-    "guide": "Dance guide for Sunrise (feat. LEO & Viola)"
+    "name": "Sunrise feat. LEO  Viola",
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:05",
+    "guide": "Dance guide for Sunrise (feat. LEO & Viola)",
+    "original_name": "Sunrise (feat. LEO & Viola)"
   },
   {
     "name": "Tropical Love",
-    "description": "Artist: CHEAP feat. CREAM\nAlbum: DANCERUSH STARDOM\nBPM: 105\nLength: 1:53",
-    "guide": "Dance guide for Tropical Love"
+    "artist": "CHEAP feat. CREAM",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 105,
+    "length": "1:53",
+    "guide": "Dance guide for Tropical Love",
+    "original_name": "Tropical Love"
   },
   {
-    "name": "CHAPTER II(Ready Go)",
-    "description": "Artist: kors k feat. 福島蘭世\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 2:03",
-    "guide": "Dance guide for CHAPTER II(Ready Go)"
+    "name": "CHAPTER IIReady Go",
+    "artist": "kors k feat. 福島蘭世",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "2:03",
+    "guide": "Dance guide for CHAPTER II(Ready Go)",
+    "original_name": "CHAPTER II(Ready Go)"
   },
   {
-    "name": "Comin' Back",
-    "description": "Artist: TEMPLIME\nAlbum: DANCERUSH STARDOM\nBPM: 136\nLength: 1:56",
-    "guide": "Dance guide for Comin' Back"
+    "name": "Comin Back",
+    "artist": "TEMPLIME",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 136,
+    "length": "1:56",
+    "guide": "Dance guide for Comin' Back",
+    "original_name": "Comin' Back"
   },
   {
     "name": "7 to Smoke",
-    "description": "Artist: lapix\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:48",
-    "guide": "Dance guide for 7 to Smoke"
+    "artist": "lapix",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:48",
+    "guide": "Dance guide for 7 to Smoke",
+    "original_name": "7 to Smoke"
   },
   {
     "name": "New Solution",
-    "description": "Artist: KARUT\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:47",
-    "guide": "Dance guide for New Solution"
+    "artist": "KARUT",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:47",
+    "guide": "Dance guide for New Solution",
+    "original_name": "New Solution"
   },
   {
     "name": "8347",
-    "description": "Artist: Zekk\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:41",
-    "guide": "Dance guide for 8347"
+    "artist": "Zekk",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:41",
+    "guide": "Dance guide for 8347",
+    "original_name": "8347"
   },
   {
-    "name": "Do It!",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 145\nLength: 1:48",
-    "guide": "Dance guide for Do It!"
+    "name": "Do It",
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 145,
+    "length": "1:48",
+    "guide": "Dance guide for Do It!",
+    "original_name": "Do It!"
   },
   {
     "name": "Orange Lullaby",
-    "description": "Artist: Yooh\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:57",
-    "guide": "Dance guide for Orange Lullaby"
+    "artist": "Yooh",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:57",
+    "guide": "Dance guide for Orange Lullaby",
+    "original_name": "Orange Lullaby"
   },
   {
     "name": "Ideal Sunset",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:49",
-    "guide": "Dance guide for Ideal Sunset"
+    "artist": "KAN TAKAHIKO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:49",
+    "guide": "Dance guide for Ideal Sunset",
+    "original_name": "Ideal Sunset"
   },
   {
     "name": "Flow",
-    "description": "Artist: NUU$HI\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:51",
-    "guide": "Dance guide for Flow"
+    "artist": "NUU$HI",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:51",
+    "guide": "Dance guide for Flow",
+    "original_name": "Flow"
   },
   {
     "name": "Anxiety",
-    "description": "Artist: YUKIYANAGI\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:43",
-    "guide": "Dance guide for Anxiety"
+    "artist": "YUKIYANAGI",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:43",
+    "guide": "Dance guide for Anxiety",
+    "original_name": "Anxiety"
   },
   {
     "name": "Trash",
-    "description": "Artist: Candy House\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:53",
-    "guide": "Dance guide for Trash"
+    "artist": "Candy House",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:53",
+    "guide": "Dance guide for Trash",
+    "original_name": "Trash"
   },
   {
-    "name": "↑↑↓↓←→←→BA",
-    "description": "Artist: meiyo\nAlbum: DANCERUSH STARDOM\nBPM: 124\nLength: 2:08",
-    "guide": "Dance guide for ↑↑↓↓←→←→BA"
-  },
-  {
-    "name": "GRADIUS REMIX（↑↑↓↓←→←→BA Ver.)",
-    "description": "Artist: TOKYO MACHINE\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:54",
-    "guide": "Dance guide for GRADIUS REMIX（↑↑↓↓←→←→BA Ver.)"
+    "name": "GRADIUS REMIXBA Ver.",
+    "artist": "TOKYO MACHINE",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:54",
+    "guide": "Dance guide for GRADIUS REMIX（↑↑↓↓←→←→BA Ver.)",
+    "original_name": "GRADIUS REMIX（↑↑↓↓←→←→BA Ver.)"
   },
   {
     "name": "You Take My Soul",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:54",
-    "guide": "Dance guide for You Take My Soul"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:54",
+    "guide": "Dance guide for You Take My Soul",
+    "original_name": "You Take My Soul"
   },
   {
     "name": "Golden Palms",
-    "description": "Artist: Dirty Androids\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 2:01",
-    "guide": "Dance guide for Golden Palms"
+    "artist": "Dirty Androids",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "2:01",
+    "guide": "Dance guide for Golden Palms",
+    "original_name": "Golden Palms"
   },
   {
-    "name": "Let's Party!!",
-    "description": "Artist: Relect\nAlbum: DANCERUSH STARDOM\nBPM: 122\nLength: 1:53",
-    "guide": "Dance guide for Let's Party!!"
+    "name": "Lets Party",
+    "artist": "Relect",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 122,
+    "length": "1:53",
+    "guide": "Dance guide for Let's Party!!",
+    "original_name": "Let's Party!!"
   },
   {
     "name": "Ignited Night",
-    "description": "Artist: HHH\nAlbum: Rainbow☆Rainbow.\nBPM: 149\nLength: 1:34",
-    "guide": "Dance guide for Ignited Night"
+    "artist": "HHH",
+    "album": "Rainbow☆Rainbow.",
+    "bpm": 149,
+    "length": "1:34",
+    "guide": "Dance guide for Ignited Night",
+    "original_name": "Ignited Night"
   },
   {
     "name": "Neon Rider",
-    "description": "Artist: RoughSketch\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:50",
-    "guide": "Dance guide for Neon Rider"
+    "artist": "RoughSketch",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:50",
+    "guide": "Dance guide for Neon Rider",
+    "original_name": "Neon Rider"
   },
   {
     "name": "Catastrophic Dance",
-    "description": "Artist: the wandering bard feat. 志方あきこ\nAlbum: DANCERUSH STARDOM\nBPM: 145\nLength: 1:58",
-    "guide": "Dance guide for Catastrophic Dance"
+    "artist": "the wandering bard feat. 志方あきこ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 145,
+    "length": "1:58",
+    "guide": "Dance guide for Catastrophic Dance",
+    "original_name": "Catastrophic Dance"
   },
   {
     "name": "Without Words",
-    "description": "Artist: Dominant feat. Space\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:55",
-    "guide": "Dance guide for Without Words"
+    "artist": "Dominant feat. Space",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:55",
+    "guide": "Dance guide for Without Words",
+    "original_name": "Without Words"
   },
   {
     "name": "Oboro Cybernetics",
-    "description": "Artist: Tanchiky\nAlbum: DANCERUSH STARDOM\nBPM: 121\nLength: 1:55",
-    "guide": "Dance guide for Oboro Cybernetics"
+    "artist": "Tanchiky",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 121,
+    "length": "1:55",
+    "guide": "Dance guide for Oboro Cybernetics",
+    "original_name": "Oboro Cybernetics"
   },
   {
     "name": "Sweet Bordeaux Nightmare",
-    "description": "Artist: かめりあ\nAlbum: DANCERUSH STARDOM\nBPM: 129\nLength: 2:02",
-    "guide": "Dance guide for Sweet Bordeaux Nightmare"
+    "artist": "かめりあ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 129,
+    "length": "2:02",
+    "guide": "Dance guide for Sweet Bordeaux Nightmare",
+    "original_name": "Sweet Bordeaux Nightmare"
   },
   {
     "name": "Draw the Savage",
-    "description": "Artist: Ryunosuke Kudo\nAlbum: DANCERUSH STARDOM\nBPM: 134\nLength: 2:00",
-    "guide": "Dance guide for Draw the Savage"
+    "artist": "Ryunosuke Kudo",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 134,
+    "length": "2:00",
+    "guide": "Dance guide for Draw the Savage",
+    "original_name": "Draw the Savage"
   },
   {
     "name": "Linkage",
-    "description": "Artist: DJ WILDPARTY\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 2:01",
-    "guide": "Dance guide for Linkage"
+    "artist": "DJ WILDPARTY",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "2:01",
+    "guide": "Dance guide for Linkage",
+    "original_name": "Linkage"
   },
   {
     "name": "Come aROUND",
-    "description": "Artist: nora2r feat. TRIΔNGLE\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:55",
-    "guide": "Dance guide for Come aROUND"
+    "artist": "nora2r feat. TRIΔNGLE",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "1:55",
+    "guide": "Dance guide for Come aROUND",
+    "original_name": "Come aROUND"
   },
   {
     "name": "Tropical Juice",
-    "description": "Artist: NATSUMI\nAlbum: DANCERUSH STARDOM\nBPM: 127\nLength: 2:04",
-    "guide": "Dance guide for Tropical Juice"
-  },
-  {
-    "name": "insist",
-    "description": "Artist: Tomoyuki Uchida feat. 秋成\nAlbum: DANCERUSH STARDOM\nBPM: 136\nLength: 1:57",
-    "guide": "Dance guide for insist"
-  },
-  {
-    "name": "Bring Me Back",
-    "description": "Artist: 9W3R7Y\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 2:09",
-    "guide": "Dance guide for Bring Me Back"
+    "artist": "NATSUMI",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 127,
+    "length": "2:04",
+    "guide": "Dance guide for Tropical Juice",
+    "original_name": "Tropical Juice"
   },
   {
     "name": "Caldwell 99",
-    "description": "Artist: BlackY\nAlbum: DANCERUSH STARDOM\nBPM: 142\nLength: 2:03",
-    "guide": "Dance guide for Caldwell 99"
+    "artist": "BlackY",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 142,
+    "length": "2:03",
+    "guide": "Dance guide for Caldwell 99",
+    "original_name": "Caldwell 99"
   },
   {
-    "name": "So Fabulous !!",
-    "description": "Artist: Ryu☆ feat. Dai\nAlbum: DANCERUSH STARDOM\nBPM: 149\nLength: 2:01",
-    "guide": "Dance guide for So Fabulous !!"
+    "name": "So Fabulous",
+    "artist": "Ryu☆ feat. Dai",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 149,
+    "length": "2:01",
+    "guide": "Dance guide for So Fabulous !!",
+    "original_name": "So Fabulous !!"
   },
   {
     "name": "Basement Floor",
-    "description": "Artist: ZAQUVA\nAlbum: DANCERUSH STARDOM\nBPM: 124\nLength: 1:49",
-    "guide": "Dance guide for Basement Floor"
+    "artist": "ZAQUVA",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 124,
+    "length": "1:49",
+    "guide": "Dance guide for Basement Floor",
+    "original_name": "Basement Floor"
   },
   {
     "name": "Buss Tune",
-    "description": "Artist: DJ RoughSketch\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:56",
-    "guide": "Dance guide for Buss Tune"
+    "artist": "DJ RoughSketch",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:56",
+    "guide": "Dance guide for Buss Tune",
+    "original_name": "Buss Tune"
   },
   {
     "name": "Killer Ability",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:04",
-    "guide": "Dance guide for Killer Ability"
-  },
-  {
-    "name": "Continue",
-    "description": "Artist: PRI feat. DASK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:55",
-    "guide": "Dance guide for Continue"
-  },
-  {
-    "name": "CUTIE",
-    "description": "Artist: KO3\nAlbum: DANCERUSH STARDOM\nBPM: 126\nLength: 2:02",
-    "guide": "Dance guide for CUTIE"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:04",
+    "guide": "Dance guide for Killer Ability",
+    "original_name": "Killer Ability"
   },
   {
     "name": "Into UR Heart",
-    "description": "Artist: Sota Fujimori feat. yoshiko\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 2:04",
-    "guide": "Dance guide for Into UR Heart"
+    "artist": "Sota Fujimori feat. yoshiko",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "2:04",
+    "guide": "Dance guide for Into UR Heart",
+    "original_name": "Into UR Heart"
   },
   {
-    "name": "Sleepin' in the night",
-    "description": "Artist: nagomu tamaki\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 2:00",
-    "guide": "Dance guide for Sleepin' in the night"
+    "name": "Sleepin in the night",
+    "artist": "nagomu tamaki",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "2:00",
+    "guide": "Dance guide for Sleepin' in the night",
+    "original_name": "Sleepin' in the night"
   },
   {
     "name": "New High",
-    "description": "Artist: The Herb Shop\nAlbum: DANCERUSH STARDOM\nBPM: 126\nLength: 1:51",
-    "guide": "Dance guide for New High"
+    "artist": "The Herb Shop",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 126,
+    "length": "1:51",
+    "guide": "Dance guide for New High",
+    "original_name": "New High"
   },
   {
     "name": "Freeway Shuffle",
-    "description": "Artist: dj TAKA\nAlbum: DANCERUSH STARDOM\nBPM: 145\nLength: 1:43",
-    "guide": "Dance guide for Freeway Shuffle"
+    "artist": "dj TAKA",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 145,
+    "length": "1:43",
+    "guide": "Dance guide for Freeway Shuffle",
+    "original_name": "Freeway Shuffle"
   },
   {
     "name": "Crazy Shuffle",
-    "description": "Artist: Yooh\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:13",
-    "guide": "Dance guide for Crazy Shuffle"
+    "artist": "Yooh",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:13",
+    "guide": "Dance guide for Crazy Shuffle",
+    "original_name": "Crazy Shuffle"
   },
   {
     "name": "Kill The Beat",
-    "description": "Artist: lapix\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:37",
-    "guide": "Dance guide for Kill The Beat"
+    "artist": "lapix",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:37",
+    "guide": "Dance guide for Kill The Beat",
+    "original_name": "Kill The Beat"
   },
   {
     "name": "bass 2 bass",
-    "description": "Artist: Ryu☆\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:39",
-    "guide": "Dance guide for bass 2 bass"
+    "artist": "Ryu☆",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:39",
+    "guide": "Dance guide for bass 2 bass",
+    "original_name": "bass 2 bass"
   },
   {
-    "name": "Summer's End",
-    "description": "Artist: Nhato\nAlbum: DANCERUSH STARDOM\nBPM: 126\nLength: 1:55",
-    "guide": "Dance guide for Summer's End"
+    "name": "Summers End",
+    "artist": "Nhato",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 126,
+    "length": "1:55",
+    "guide": "Dance guide for Summer's End",
+    "original_name": "Summer's End"
   },
   {
-    "name": "Party Jumpin'",
-    "description": "Artist: KO3\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:56",
-    "guide": "Dance guide for Party Jumpin'"
+    "name": "Party Jumpin",
+    "artist": "KO3",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:56",
+    "guide": "Dance guide for Party Jumpin'",
+    "original_name": "Party Jumpin'"
   },
   {
     "name": "Visnu",
-    "description": "Artist: Blacklolita\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:54",
-    "guide": "Dance guide for Visnu"
+    "artist": "Blacklolita",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:54",
+    "guide": "Dance guide for Visnu",
+    "original_name": "Visnu"
   },
   {
     "name": "Love Me",
-    "description": "Artist: Kenichi Chiba\nAlbum: DANCERUSH STARDOM\nBPM: 118\nLength: 1:50",
-    "guide": "Dance guide for Love Me"
+    "artist": "Kenichi Chiba",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 118,
+    "length": "1:50",
+    "guide": "Dance guide for Love Me",
+    "original_name": "Love Me"
   },
   {
     "name": "Audiovisual",
-    "description": "Artist: Moe Shop\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:50",
-    "guide": "Dance guide for Audiovisual"
+    "artist": "Moe Shop",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:50",
+    "guide": "Dance guide for Audiovisual",
+    "original_name": "Audiovisual"
   },
   {
     "name": "Stepper",
-    "description": "Artist: PSYQUI\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:48",
-    "guide": "Dance guide for Stepper"
+    "artist": "PSYQUI",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:48",
+    "guide": "Dance guide for Stepper",
+    "original_name": "Stepper"
   },
   {
     "name": "December in Strasbourg",
-    "description": "Artist: nana\nAlbum: DANCERUSH STARDOM\nBPM: 115\nLength: 1:44",
-    "guide": "Dance guide for December in Strasbourg"
+    "artist": "nana",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 115,
+    "length": "1:44",
+    "guide": "Dance guide for December in Strasbourg",
+    "original_name": "December in Strasbourg"
   },
   {
-    "name": "Pandora's Box",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:51",
-    "guide": "Dance guide for Pandora's Box"
+    "name": "Pandoras Box",
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:51",
+    "guide": "Dance guide for Pandora's Box",
+    "original_name": "Pandora's Box"
   },
   {
     "name": "Bounce To This",
-    "description": "Artist: android52\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:43",
-    "guide": "Dance guide for Bounce To This"
+    "artist": "android52",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:43",
+    "guide": "Dance guide for Bounce To This",
+    "original_name": "Bounce To This"
   },
   {
     "name": "Too Late Snow",
-    "description": "Artist: moimoi feat. Xceon feat. Dai.\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 2:03",
-    "guide": "Dance guide for Too Late Snow"
+    "artist": "moimoi feat. Xceon feat. Dai.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "2:03",
+    "guide": "Dance guide for Too Late Snow",
+    "original_name": "Too Late Snow"
   },
   {
     "name": "Sleepwell",
-    "description": "Artist: DJ WILDPARTY\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:46",
-    "guide": "Dance guide for Sleepwell"
+    "artist": "DJ WILDPARTY",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:46",
+    "guide": "Dance guide for Sleepwell",
+    "original_name": "Sleepwell"
   },
   {
-    "name": "Spin & Slide",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 137\nLength: 1:43",
-    "guide": "Dance guide for Spin & Slide"
+    "name": "Spin  Slide",
+    "artist": "KAN TAKAHIKO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 137,
+    "length": "1:43",
+    "guide": "Dance guide for Spin & Slide",
+    "original_name": "Spin & Slide"
   },
   {
     "name": "E",
-    "description": "Artist: dj MAX STEROID\nAlbum: DANCERUSH STARDOM\nBPM: 152\nLength: 2:00",
-    "guide": "Dance guide for E"
+    "artist": "dj MAX STEROID",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 152,
+    "length": "2:00",
+    "guide": "Dance guide for E",
+    "original_name": "E"
   },
   {
-    "name": "Let's DANCE aROUND!!",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 126\nLength: 1:54",
-    "guide": "Dance guide for Let's DANCE aROUND!!"
+    "name": "Lets DANCE aROUND",
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 126,
+    "length": "1:54",
+    "guide": "Dance guide for Let's DANCE aROUND!!",
+    "original_name": "Let's DANCE aROUND!!"
   },
   {
     "name": "Touch My Body",
-    "description": "Artist: anubasu-anubasu\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 2:01",
-    "guide": "Dance guide for Touch My Body"
+    "artist": "anubasu-anubasu",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "2:01",
+    "guide": "Dance guide for Touch My Body",
+    "original_name": "Touch My Body"
   },
   {
     "name": "Virus Funk",
-    "description": "Artist: Nhato\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 2:01",
-    "guide": "Dance guide for Virus Funk"
+    "artist": "Nhato",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "2:01",
+    "guide": "Dance guide for Virus Funk",
+    "original_name": "Virus Funk"
   },
   {
     "name": "Love You",
-    "description": "Artist: KE!JU\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:49",
-    "guide": "Dance guide for Love You"
+    "artist": "KE!JU",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:49",
+    "guide": "Dance guide for Love You",
+    "original_name": "Love You"
   },
   {
     "name": "Watch Out Pt.2",
-    "description": "Artist: DJ Mass MAD Izm* feat. DJ Yoshitaka\nAlbum: DANCERUSH STARDOM\nBPM: 148\nLength: 1:50",
-    "guide": "Dance guide for Watch Out Pt.2"
+    "artist": "DJ Mass MAD Izm* feat. DJ Yoshitaka",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 148,
+    "length": "1:50",
+    "guide": "Dance guide for Watch Out Pt.2",
+    "original_name": "Watch Out Pt.2"
   },
   {
     "name": "Virtual Bit",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 152\nLength: 1:58",
-    "guide": "Dance guide for Virtual Bit"
+    "artist": "KAN TAKAHIKO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 152,
+    "length": "1:58",
+    "guide": "Dance guide for Virtual Bit",
+    "original_name": "Virtual Bit"
   },
   {
     "name": "Debug Dance",
-    "description": "Artist: lapix\nAlbum: DANCERUSH STARDOM\nBPM: 151\nLength: 2:00",
-    "guide": "Dance guide for Debug Dance"
+    "artist": "lapix",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 151,
+    "length": "2:00",
+    "guide": "Dance guide for Debug Dance",
+    "original_name": "Debug Dance"
   },
   {
     "name": "Stay Alone",
-    "description": "Artist: コバヤシユウヤ\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:59",
-    "guide": "Dance guide for Stay Alone"
+    "artist": "コバヤシユウヤ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:59",
+    "guide": "Dance guide for Stay Alone",
+    "original_name": "Stay Alone"
   },
   {
-    "name": "I-W-U (I Want U)",
-    "description": "Artist: nagomu tamaki\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:59",
-    "guide": "Dance guide for I-W-U (I Want U)"
+    "name": "I-W-U I Want U",
+    "artist": "nagomu tamaki",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:59",
+    "guide": "Dance guide for I-W-U (I Want U)",
+    "original_name": "I-W-U (I Want U)"
   },
   {
-    "name": "Get Up! feat. Kanae Asaba",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:58",
-    "guide": "Dance guide for Get Up! feat. Kanae Asaba"
+    "name": "Get Up feat. Kanae Asaba",
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:58",
+    "guide": "Dance guide for Get Up! feat. Kanae Asaba",
+    "original_name": "Get Up! feat. Kanae Asaba"
   },
   {
     "name": "Sky Is The Limit",
-    "description": "Artist: Sota F. feat. Anna\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:42",
-    "guide": "Dance guide for Sky Is The Limit"
+    "artist": "Sota F. feat. Anna",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:42",
+    "guide": "Dance guide for Sky Is The Limit",
+    "original_name": "Sky Is The Limit"
   },
   {
-    "name": "Shall We Matching?",
-    "description": "Artist: まろん feat. みゅい\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 2:01",
-    "guide": "Dance guide for Shall We Matching?"
+    "name": "Shall We Matching_",
+    "artist": "まろん feat. みゅい",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "2:01",
+    "guide": "Dance guide for Shall We Matching?",
+    "original_name": "Shall We Matching?"
   },
   {
     "name": "私をディスコに連れてって TOKYO",
-    "description": "Artist: U1 vs U1 overground\nAlbum: DANCERUSH STARDOM\nBPM: 142\nLength: 1:59",
-    "guide": "Dance guide for 私をディスコに連れてって TOKYO"
+    "artist": "U1 vs U1 overground",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 142,
+    "length": "1:59",
+    "guide": "Dance guide for 私をディスコに連れてって TOKYO",
+    "original_name": "私をディスコに連れてって TOKYO"
   },
   {
     "name": "Bad Riddim",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 105\nLength: 1:55",
-    "guide": "Dance guide for Bad Riddim"
-  },
-  {
-    "name": "Second Heaven -Samba,Samba,SomeBody MIX-",
-    "description": "Artist: DJ YOSHITAKA\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:48",
-    "guide": "Dance guide for Second Heaven -Samba,Samba,SomeBody MIX-"
+    "artist": "KAN TAKAHIKO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 105,
+    "length": "1:55",
+    "guide": "Dance guide for Bad Riddim",
+    "original_name": "Bad Riddim"
   },
   {
     "name": "Forgetting Machine",
-    "description": "Artist: TAKU INOUE\nAlbum: DANCERUSH STARDOM\nBPM: 174\nLength: 1:42",
-    "guide": "Dance guide for Forgetting Machine"
+    "artist": "TAKU INOUE",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 174,
+    "length": "1:42",
+    "guide": "Dance guide for Forgetting Machine",
+    "original_name": "Forgetting Machine"
   },
   {
     "name": "Hastur",
-    "description": "Artist: USAO\nAlbum: DANCERUSH STARDOM\nBPM: 118\nLength: 1:54",
-    "guide": "Dance guide for Hastur"
+    "artist": "USAO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 118,
+    "length": "1:54",
+    "guide": "Dance guide for Hastur",
+    "original_name": "Hastur"
   },
   {
-    "name": "Don't Be Afraid",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:37",
-    "guide": "Dance guide for Don't Be Afraid"
+    "name": "Dont Be Afraid",
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:37",
+    "guide": "Dance guide for Don't Be Afraid",
+    "original_name": "Don't Be Afraid"
   },
   {
     "name": "Poochie",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 110-220\nLength: 1:58",
-    "guide": "Dance guide for Poochie"
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      110,
+      220
+    ],
+    "length": "1:58",
+    "guide": "Dance guide for Poochie",
+    "original_name": "Poochie"
   },
   {
     "name": "Honey Bounce",
-    "description": "Artist: nora2r\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:45",
-    "guide": "Dance guide for Honey Bounce"
+    "artist": "nora2r",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:45",
+    "guide": "Dance guide for Honey Bounce",
+    "original_name": "Honey Bounce"
   },
   {
     "name": "BREDLI",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:48",
-    "guide": "Dance guide for BREDLI"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:48",
+    "guide": "Dance guide for BREDLI",
+    "original_name": "BREDLI"
   },
   {
     "name": "BENJAMIN",
-    "description": "Artist: MARON\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:50",
-    "guide": "Dance guide for BENJAMIN"
+    "artist": "MARON",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:50",
+    "guide": "Dance guide for BENJAMIN",
+    "original_name": "BENJAMIN"
   },
   {
     "name": "Awakening",
-    "description": "Artist: Shouya Namai\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:51",
-    "guide": "Dance guide for Awakening"
+    "artist": "Shouya Namai",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:51",
+    "guide": "Dance guide for Awakening",
+    "original_name": "Awakening"
   },
   {
     "name": "DEVILFISHMANのテーマ",
-    "description": "Artist: 劇団レコード\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:59",
-    "guide": "Dance guide for DEVILFISHMANのテーマ"
+    "artist": "劇団レコード",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:59",
+    "guide": "Dance guide for DEVILFISHMANのテーマ",
+    "original_name": "DEVILFISHMANのテーマ"
   },
   {
-    "name": "Synth Presets & Sample Loops",
-    "description": "Artist: BEMANI Sound Team \"90s crew cut\"\nAlbum: DANCERUSH STARDOM\nBPM: 126\nLength: 1:51",
-    "guide": "Dance guide for Synth Presets & Sample Loops"
+    "name": "Synth Presets  Sample Loops",
+    "artist": "BEMANI Sound Team \"90s crew cut\"",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 126,
+    "length": "1:51",
+    "guide": "Dance guide for Synth Presets & Sample Loops",
+    "original_name": "Synth Presets & Sample Loops"
   },
   {
     "name": "Shuffle The Cards",
-    "description": "Artist: uno\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:52",
-    "guide": "Dance guide for Shuffle The Cards"
+    "artist": "uno",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:52",
+    "guide": "Dance guide for Shuffle The Cards",
+    "original_name": "Shuffle The Cards"
   },
   {
     "name": "Penguin Morning",
-    "description": "Artist: nora2r\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:53",
-    "guide": "Dance guide for Penguin Morning"
+    "artist": "nora2r",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:53",
+    "guide": "Dance guide for Penguin Morning",
+    "original_name": "Penguin Morning"
   },
   {
-    "name": "neu (STARDOM Remix)",
-    "description": "Artist: 少年ラジオ feat. PON\nAlbum: DANCERUSH STARDOM\nBPM: 133\nLength: 1:52",
-    "guide": "Dance guide for neu (STARDOM Remix)"
+    "name": "neu STARDOM Remix",
+    "artist": "少年ラジオ feat. PON",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 133,
+    "length": "1:52",
+    "guide": "Dance guide for neu (STARDOM Remix)",
+    "original_name": "neu (STARDOM Remix)"
   },
   {
     "name": "Metric",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 123\nLength: 1:59",
-    "guide": "Dance guide for Metric"
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 123,
+    "length": "1:59",
+    "guide": "Dance guide for Metric",
+    "original_name": "Metric"
   },
   {
     "name": "Crystal Clear",
-    "description": "Artist: Stessie\nAlbum: DANCERUSH STARDOM\nBPM: 124\nLength: 1:54",
-    "guide": "Dance guide for Crystal Clear"
+    "artist": "Stessie",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 124,
+    "length": "1:54",
+    "guide": "Dance guide for Crystal Clear",
+    "original_name": "Crystal Clear"
   },
   {
     "name": "WELCOME TO MY GAME",
-    "description": "Artist: GUCHON\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:40",
-    "guide": "Dance guide for WELCOME TO MY GAME"
+    "artist": "GUCHON",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:40",
+    "guide": "Dance guide for WELCOME TO MY GAME",
+    "original_name": "WELCOME TO MY GAME"
   },
   {
     "name": "melody H4CKER",
-    "description": "Artist: Moe Shop\nAlbum: DANCERUSH STARDOM\nBPM: 155\nLength: 1:43",
-    "guide": "Dance guide for melody H4CKER"
+    "artist": "Moe Shop",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 155,
+    "length": "1:43",
+    "guide": "Dance guide for melody H4CKER",
+    "original_name": "melody H4CKER"
   },
   {
     "name": "Brand New Step",
-    "description": "Artist: Kradness\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:50",
-    "guide": "Dance guide for Brand New Step"
+    "artist": "Kradness",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 120,
+    "length": "1:50",
+    "guide": "Dance guide for Brand New Step",
+    "original_name": "Brand New Step"
   },
   {
     "name": "HANDS UP IN THE AIR",
-    "description": "Artist: U1\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:42",
-    "guide": "Dance guide for HANDS UP IN THE AIR"
+    "artist": "U1",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:42",
+    "guide": "Dance guide for HANDS UP IN THE AIR",
+    "original_name": "HANDS UP IN THE AIR"
   },
   {
     "name": "Tropical White",
-    "description": "Artist: TEMPLIME\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:46",
-    "guide": "Dance guide for Tropical White"
+    "artist": "TEMPLIME",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:46",
+    "guide": "Dance guide for Tropical White",
+    "original_name": "Tropical White"
   },
   {
     "name": "Rock The Club",
-    "description": "Artist: Expander\nAlbum: DANCERUSH STARDOM\nBPM: 260\nLength: 2:04",
-    "guide": "Dance guide for Rock The Club"
+    "artist": "Expander",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 260,
+    "length": "2:04",
+    "guide": "Dance guide for Rock The Club",
+    "original_name": "Rock The Club"
   },
   {
     "name": "Jumbo Drill",
-    "description": "Artist: Nizikawa\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:52",
-    "guide": "Dance guide for Jumbo Drill"
+    "artist": "Nizikawa",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:52",
+    "guide": "Dance guide for Jumbo Drill",
+    "original_name": "Jumbo Drill"
   },
   {
-    "name": "音楽 (STARDOM Remix)",
-    "description": "Artist: cosMo＠暴走P\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:59",
-    "guide": "Dance guide for 音楽 (STARDOM Remix)"
+    "name": "音楽 STARDOM Remix",
+    "artist": "cosMo＠暴走P",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:59",
+    "guide": "Dance guide for 音楽 (STARDOM Remix)",
+    "original_name": "音楽 (STARDOM Remix)"
   },
   {
     "name": "Beluga",
-    "description": "Artist: S-C-U\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:51",
-    "guide": "Dance guide for Beluga"
+    "artist": "S-C-U",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:51",
+    "guide": "Dance guide for Beluga",
+    "original_name": "Beluga"
   },
   {
     "name": "All All Night",
-    "description": "Artist: Ba-Boom\nAlbum: DANCERUSH STARDOM\nBPM: 129\nLength: 2:00",
-    "guide": "Dance guide for All All Night"
+    "artist": "Ba-Boom",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 129,
+    "length": "2:00",
+    "guide": "Dance guide for All All Night",
+    "original_name": "All All Night"
   },
   {
     "name": "FLASH BACK",
-    "description": "Artist: Musicarus\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:58",
-    "guide": "Dance guide for FLASH BACK"
+    "artist": "Musicarus",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:58",
+    "guide": "Dance guide for FLASH BACK",
+    "original_name": "FLASH BACK"
   },
   {
     "name": "焱影",
-    "description": "Artist: RoughSkreamZ feat. 楽天斎\nAlbum: DANCERUSH STARDOM\nBPM: 136\nLength: 2:00",
-    "guide": "Dance guide for 焱影"
+    "artist": "RoughSkreamZ feat. 楽天斎",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 136,
+    "length": "2:00",
+    "guide": "Dance guide for 焱影",
+    "original_name": "焱影"
   },
   {
-    "name": "ZZ (STARDOM Remix)",
-    "description": "Artist: OSTER project\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:46",
-    "guide": "Dance guide for ZZ (STARDOM Remix)"
+    "name": "ZZ STARDOM Remix",
+    "artist": "OSTER project",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:46",
+    "guide": "Dance guide for ZZ (STARDOM Remix)",
+    "original_name": "ZZ (STARDOM Remix)"
   },
   {
-    "name": "Forgetting Machine RUNNING MAN EDITION",
-    "description": "Artist: TAKU INOUE\nAlbum: DANCERUSH STARDOM\nBPM: 174\nLength: 1:42",
-    "guide": "Dance guide for Forgetting Machine RUNNING MAN EDITION"
-  },
-  {
-    "name": "Midnight Amaretto RUNNING MAN EDITION",
-    "description": "Artist: かめりあ\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:45",
-    "guide": "Dance guide for Midnight Amaretto RUNNING MAN EDITION"
-  },
-  {
-    "name": "Bad Riddim T STEP EDITION",
-    "description": "Artist: KAN TAKAHIKO\nAlbum: DANCERUSH STARDOM\nBPM: 105\nLength: 1:55",
-    "guide": "Dance guide for Bad Riddim T STEP EDITION"
-  },
-  {
-    "name": "DOWNER & UPPER T STEP EDITION",
-    "description": "Artist: DJ TOTTO\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:32",
-    "guide": "Dance guide for DOWNER & UPPER T STEP EDITION"
-  },
-  {
-    "name": "†渚の小悪魔ラヴリィ～レイディオ† (STARDOM Remix) SPONGEBOB EDITION",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 107\nLength: 1:51",
-    "guide": "Dance guide for †渚の小悪魔ラヴリィ～レイディオ† (STARDOM Remix) SPONGEBOB EDITION"
-  },
-  {
-    "name": "Second Heaven -Samba,Samba,SomeBody MIX- SPONGEBOB EDITION",
-    "description": "Artist: DJ YOSHITAKA\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:48",
-    "guide": "Dance guide for Second Heaven -Samba,Samba,SomeBody MIX- SPONGEBOB EDITION"
-  },
-  {
-    "name": "Red Hot Chili Samba!",
-    "description": "Artist: ARM\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:01",
-    "guide": "Dance guide for Red Hot Chili Samba!"
-  },
-  {
-    "name": "NewAige CHARLESTON EDITION",
-    "description": "Artist: HuΣeR\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:55",
-    "guide": "Dance guide for NewAige CHARLESTON EDITION"
-  },
-  {
-    "name": "GHOST KINGDOM CHARLESTON EDITION",
-    "description": "Artist: 劇団レコード\nAlbum: DANCERUSH STARDOM\nBPM: 118\nLength: 1:49",
-    "guide": "Dance guide for GHOST KINGDOM CHARLESTON EDITION"
-  },
-  {
-    "name": "Majestic CRAB STEP EDITION",
-    "description": "Artist: Dirty Androids\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:40",
-    "guide": "Dance guide for Majestic CRAB STEP EDITION"
-  },
-  {
-    "name": "Robot Loves Smoked-Salmon CRAB STEP EDITION",
-    "description": "Artist: The Foie-Gras of The Sea\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:39",
-    "guide": "Dance guide for Robot Loves Smoked-Salmon CRAB STEP EDITION"
-  },
-  {
-    "name": "Don't Stop!! RUNNING MAN EDITION",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 129\nLength: 1:53",
-    "guide": "Dance guide for Don't Stop!! RUNNING MAN EDITION"
-  },
-  {
-    "name": "Party Jumpin' RUNNING MAN EDITION",
-    "description": "Artist: KO3\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:56",
-    "guide": "Dance guide for Party Jumpin' RUNNING MAN EDITION"
+    "name": "Red Hot Chili Samba",
+    "artist": "ARM",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:01",
+    "guide": "Dance guide for Red Hot Chili Samba!",
+    "original_name": "Red Hot Chili Samba!"
   },
   {
     "name": "about right",
-    "description": "Artist: The Foie-Gras of the Sea\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:03",
-    "guide": "Dance guide for about right"
-  },
-  {
-    "name": "BREDLI RUNNING MAN EDITION",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:48",
-    "guide": "Dance guide for BREDLI RUNNING MAN EDITION"
-  },
-  {
-    "name": "BENJAMIN RUNNING MAN EDITION",
-    "description": "Artist: MARON\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:50",
-    "guide": "Dance guide for BENJAMIN RUNNING MAN EDITION"
-  },
-  {
-    "name": "HighBALL T STEP EDITION",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:35",
-    "guide": "Dance guide for HighBALL T STEP EDITION"
-  },
-  {
-    "name": "True Blue (STARDOM Remix) T STEP EDITION",
-    "description": "Artist: かめりあ\nAlbum: DANCERUSH STARDOM\nBPM: 142\nLength: 2:02",
-    "guide": "Dance guide for True Blue (STARDOM Remix) T STEP EDITION"
-  },
-  {
-    "name": "Wicked SPONGEBOB EDITION",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:44",
-    "guide": "Dance guide for Wicked SPONGEBOB EDITION"
-  },
-  {
-    "name": "Switch SPONGEBOB EDITION",
-    "description": "Artist: Dubscribe\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:54",
-    "guide": "Dance guide for Switch SPONGEBOB EDITION"
+    "artist": "The Foie-Gras of the Sea",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:03",
+    "guide": "Dance guide for about right",
+    "original_name": "about right"
   },
   {
     "name": "A Vague Idea",
-    "description": "Artist: PHQUASE\nAlbum: DANCERUSH STARDOM\nBPM: 134\nLength: 1:54",
-    "guide": "Dance guide for A Vague Idea"
-  },
-  {
-    "name": "Broadway Walk CHARLESTON EDITION",
-    "description": "Artist: Dirty Androids\nAlbum: DANCERUSH STARDOM\nBPM: 117\nLength: 1:43",
-    "guide": "Dance guide for Broadway Walk CHARLESTON EDITION"
-  },
-  {
-    "name": "Oppress CHARLESTON EDITION",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:06",
-    "guide": "Dance guide for Oppress CHARLESTON EDITION"
-  },
-  {
-    "name": "Honey Bounce CRAB STEP EDITION",
-    "description": "Artist: nora2r\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:45",
-    "guide": "Dance guide for Honey Bounce CRAB STEP EDITION"
-  },
-  {
-    "name": "December in Strasbourg CRAB STEP EDITION",
-    "description": "Artist: nana\nAlbum: DANCERUSH STARDOM\nBPM: 115\nLength: 1:44",
-    "guide": "Dance guide for December in Strasbourg CRAB STEP EDITION"
-  },
-  {
-    "name": "Shuffle The Cards RUNNING MAN EDITION",
-    "description": "Artist: uno\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:52",
-    "guide": "Dance guide for Shuffle The Cards RUNNING MAN EDITION"
-  },
-  {
-    "name": "JOK3R RUNNING MAN EDITION",
-    "description": "Artist: Yuta Imai\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:59",
-    "guide": "Dance guide for JOK3R RUNNING MAN EDITION"
+    "artist": "PHQUASE",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 134,
+    "length": "1:54",
+    "guide": "Dance guide for A Vague Idea",
+    "original_name": "A Vague Idea"
   },
   {
     "name": "So What",
-    "description": "Artist: PRI feat. DASK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:48",
-    "guide": "Dance guide for So What"
-  },
-  {
-    "name": "Midland Mainline RUNNING MAN EDITION",
-    "description": "Artist: Genick\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:42",
-    "guide": "Dance guide for Midland Mainline RUNNING MAN EDITION"
-  },
-  {
-    "name": "Trash RUNNING MAN EDITION",
-    "description": "Artist: Candy House\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:53",
-    "guide": "Dance guide for Trash RUNNING MAN EDITION"
-  },
-  {
-    "name": "Penguin Morning SPONGEBOB EDITION",
-    "description": "Artist: nora2r\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:53",
-    "guide": "Dance guide for Penguin Morning SPONGEBOB EDITION"
-  },
-  {
-    "name": "Bounce To This SPONGEBOB EDITION",
-    "description": "Artist: android52\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:43",
-    "guide": "Dance guide for Bounce To This SPONGEBOB EDITION"
-  },
-  {
-    "name": "Don't Be Afraid T STEP EDITION",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:37",
-    "guide": "Dance guide for Don't Be Afraid T STEP EDITION"
-  },
-  {
-    "name": "You Take My Soul T STEP EDITION",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:54",
-    "guide": "Dance guide for You Take My Soul T STEP EDITION"
+    "artist": "PRI feat. DASK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:48",
+    "guide": "Dance guide for So What",
+    "original_name": "So What"
   },
   {
     "name": "Light of Love",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:52",
-    "guide": "Dance guide for Light of Love"
-  },
-  {
-    "name": "Shuffle cats RUNNING MAN EDITION",
-    "description": "Artist: 猫叉Master\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:56",
-    "guide": "Dance guide for Shuffle cats RUNNING MAN EDITION"
-  },
-  {
-    "name": "WELCOME TO MY GAME RUNNING MAN EDITION",
-    "description": "Artist: GUCHON\nAlbum: DANCERUSH STARDOM\nBPM: 120\nLength: 1:40",
-    "guide": "Dance guide for WELCOME TO MY GAME RUNNING MAN EDITION"
-  },
-  {
-    "name": "DO YOU WANNA PARTY!!(DJ KEN-BOW MIX) RUNNING MAN EDITION",
-    "description": "Artist: HiBiKi\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:35",
-    "guide": "Dance guide for DO YOU WANNA PARTY!!(DJ KEN-BOW MIX) RUNNING MAN EDITION"
-  },
-  {
-    "name": "LUV CAN SAVE U RUNNING MAN EDITION",
-    "description": "Artist: HIDEKI NAGANUMA\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 2:07",
-    "guide": "Dance guide for LUV CAN SAVE U RUNNING MAN EDITION"
-  },
-  {
-    "name": "GOLDEN CROSS RUNNING MAN EDITION",
-    "description": "Artist: dj REMO-CON feat. dj TAKA\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 2:01",
-    "guide": "Dance guide for GOLDEN CROSS RUNNING MAN EDITION"
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:52",
+    "guide": "Dance guide for Light of Love",
+    "original_name": "Light of Love"
   },
   {
     "name": "ROCK THE PARTY",
-    "description": "Artist: KE!JU\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:05",
-    "guide": "Dance guide for ROCK THE PARTY"
+    "artist": "KE!JU",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:05",
+    "guide": "Dance guide for ROCK THE PARTY",
+    "original_name": "ROCK THE PARTY"
   },
   {
-    "name": "Too Late Snow RUNNING MAN EDITION",
-    "description": "Artist: moimoi feat. Xceon feat. Dai.\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 2:03",
-    "guide": "Dance guide for Too Late Snow RUNNING MAN EDITION"
+    "name": "TITANS RETURN STARDOM Remix",
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:51",
+    "guide": "Dance guide for TITANS RETURN (STARDOM Remix)",
+    "original_name": "TITANS RETURN (STARDOM Remix)"
   },
   {
-    "name": "Tropical White RUNNING MAN EDITION",
-    "description": "Artist: TEMPLIME\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:46",
-    "guide": "Dance guide for Tropical White RUNNING MAN EDITION"
+    "name": "Sakura Reflection STARDOM Remix",
+    "artist": "Sakura Reflection",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 134,
+    "length": "1:55",
+    "guide": "Dance guide for Sakura Reflection (STARDOM Remix)",
+    "original_name": "Sakura Reflection (STARDOM Remix)"
   },
   {
-    "name": "Meltdown RUNNING MAN EDITION",
-    "description": "Artist: G Blazen\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:00",
-    "guide": "Dance guide for Meltdown RUNNING MAN EDITION"
+    "name": "gigadelic STARDOM Remix",
+    "artist": "gigadelic",
+    "album": "booklet.",
+    "bpm": 155,
+    "length": "1:45",
+    "guide": "Dance guide for gigadelic (STARDOM Remix)",
+    "original_name": "gigadelic (STARDOM Remix)"
   },
   {
-    "name": "Awakening RUNNING MAN EDITION",
-    "description": "Artist: Shouya Namai\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:51",
-    "guide": "Dance guide for Awakening RUNNING MAN EDITION"
+    "name": "ドーパミン STARDOM Remix",
+    "artist": "ドーパミン",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:59",
+    "guide": "Dance guide for ドーパミン (STARDOM Remix)",
+    "original_name": "ドーパミン (STARDOM Remix)"
   },
   {
-    "name": "MOVE! (We Keep It Movin') RUNNING MAN EDITION",
-    "description": "Artist: Jonny Dynamite! feat. Lisa - paint with stars feat. Rio Hiiragi feat. U1-ASAMi\nAlbum: in the MUSIC PLAYER of beatmania IIDX ULTIMATE MOBILE.\nBPM: 142\nLength: 2:07",
-    "guide": "Dance guide for MOVE! (We Keep It Movin') RUNNING MAN EDITION"
+    "name": "DEADLOCK STARDOM Remix",
+    "artist": "DEADLOCK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 119,
+    "length": "1:51",
+    "guide": "Dance guide for DEADLOCK (STARDOM Remix)",
+    "original_name": "DEADLOCK (STARDOM Remix)"
   },
   {
-    "name": "Get On The Floor RUNNING MAN EDITION",
-    "description": "Artist: RoughSketch\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:49",
-    "guide": "Dance guide for Get On The Floor RUNNING MAN EDITION"
+    "name": "黒髪乱れし修羅となりて STARDOM Remix",
+    "artist": "黒髪乱れし修羅となりて",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 145,
+    "length": "1:50",
+    "guide": "Dance guide for 黒髪乱れし修羅となりて (STARDOM Remix)",
+    "original_name": "黒髪乱れし修羅となりて (STARDOM Remix)"
   },
   {
-    "name": "TITANS RETURN (STARDOM Remix)",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:51",
-    "guide": "Dance guide for TITANS RETURN (STARDOM Remix)"
+    "name": "轟け恋のビーンボール STARDOM Remix",
+    "artist": "轟け！恋のビーンボール！！",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 145,
+    "length": "1:50",
+    "guide": "Dance guide for 轟け！恋のビーンボール！！ (STARDOM Remix)",
+    "original_name": "轟け！恋のビーンボール！！ (STARDOM Remix)"
   },
   {
-    "name": "Sakura Reflection (STARDOM Remix)",
-    "description": "Artist: Sakura Reflection\nAlbum: DANCERUSH STARDOM\nBPM: 134\nLength: 1:55",
-    "guide": "Dance guide for Sakura Reflection (STARDOM Remix)"
+    "name": "明鏡止水 STARDOM Remix",
+    "artist": "明鏡止水",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:59",
+    "guide": "Dance guide for 明鏡止水 (STARDOM Remix)",
+    "original_name": "明鏡止水 (STARDOM Remix)"
   },
   {
-    "name": "gigadelic (STARDOM Remix)",
-    "description": "Artist: gigadelic\nAlbum: booklet.\nBPM: 155\nLength: 1:45",
-    "guide": "Dance guide for gigadelic (STARDOM Remix)"
+    "name": "隅田川夏恋歌 STARDOM Remix",
+    "artist": "隅田川夏恋歌",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:59",
+    "guide": "Dance guide for 隅田川夏恋歌 (STARDOM Remix)",
+    "original_name": "隅田川夏恋歌 (STARDOM Remix)"
   },
   {
-    "name": "ドーパミン (STARDOM Remix)",
-    "description": "Artist: ドーパミン\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:59",
-    "guide": "Dance guide for ドーパミン (STARDOM Remix)"
+    "name": "量子の海のリントヴルム STARDOM Remix",
+    "artist": "かめりあ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:52",
+    "guide": "Dance guide for 量子の海のリントヴルム (STARDOM Remix)",
+    "original_name": "量子の海のリントヴルム (STARDOM Remix)"
   },
   {
-    "name": "DEADLOCK (STARDOM Remix)",
-    "description": "Artist: DEADLOCK\nAlbum: DANCERUSH STARDOM\nBPM: 119\nLength: 1:51",
-    "guide": "Dance guide for DEADLOCK (STARDOM Remix)"
-  },
-  {
-    "name": "黒髪乱れし修羅となりて (STARDOM Remix)",
-    "description": "Artist: 黒髪乱れし修羅となりて\nAlbum: DANCERUSH STARDOM\nBPM: 145\nLength: 1:50",
-    "guide": "Dance guide for 黒髪乱れし修羅となりて (STARDOM Remix)"
-  },
-  {
-    "name": "轟け！恋のビーンボール！！ (STARDOM Remix)",
-    "description": "Artist: 轟け！恋のビーンボール！！\nAlbum: DANCERUSH STARDOM\nBPM: 145\nLength: 1:50",
-    "guide": "Dance guide for 轟け！恋のビーンボール！！ (STARDOM Remix)"
-  },
-  {
-    "name": "明鏡止水 (STARDOM Remix)",
-    "description": "Artist: 明鏡止水\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:59",
-    "guide": "Dance guide for 明鏡止水 (STARDOM Remix)"
-  },
-  {
-    "name": "隅田川夏恋歌 (STARDOM Remix)",
-    "description": "Artist: 隅田川夏恋歌\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:59",
-    "guide": "Dance guide for 隅田川夏恋歌 (STARDOM Remix)"
-  },
-  {
-    "name": "量子の海のリントヴルム (STARDOM Remix)",
-    "description": "Artist: かめりあ\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:52",
-    "guide": "Dance guide for 量子の海のリントヴルム (STARDOM Remix)"
-  },
-  {
-    "name": "Catch Our Fire! (STARDOM Remix)",
-    "description": "Artist: kors k\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:54",
-    "guide": "Dance guide for Catch Our Fire! (STARDOM Remix)"
+    "name": "Catch Our Fire STARDOM Remix",
+    "artist": "kors k",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:54",
+    "guide": "Dance guide for Catch Our Fire! (STARDOM Remix)",
+    "original_name": "Catch Our Fire! (STARDOM Remix)"
   },
   {
     "name": "Love 2 Shuffle",
-    "description": "Artist: Sota F. feat. Starbitz\nAlbum: DANCERUSH STARDOM\nBPM: 133\nLength: 2:03",
-    "guide": "Dance guide for Love 2 Shuffle"
+    "artist": "Sota F. feat. Starbitz",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 133,
+    "length": "2:03",
+    "guide": "Dance guide for Love 2 Shuffle",
+    "original_name": "Love 2 Shuffle"
   },
   {
     "name": "Shiva",
-    "description": "Artist: Relect\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:49",
-    "guide": "Dance guide for Shiva"
+    "artist": "Relect",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:49",
+    "guide": "Dance guide for Shiva",
+    "original_name": "Shiva"
   },
   {
     "name": "Electric Dance System Music",
-    "description": "Artist: U1 overground\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:49",
-    "guide": "Dance guide for Electric Dance System Music"
+    "artist": "U1 overground",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:49",
+    "guide": "Dance guide for Electric Dance System Music",
+    "original_name": "Electric Dance System Music"
   },
   {
     "name": "Drop The Bounce",
-    "description": "Artist: Hommarju\nAlbum: DANCERUSH STARDOM\nBPM: 75-150\nLength: 1:58",
-    "guide": "Dance guide for Drop The Bounce"
+    "artist": "Hommarju",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      75,
+      150
+    ],
+    "length": "1:58",
+    "guide": "Dance guide for Drop The Bounce",
+    "original_name": "Drop The Bounce"
   },
   {
     "name": "Astrogazer",
-    "description": "Artist: DJ TOTTO\nAlbum: DANCERUSH STARDOM\nBPM: 154\nLength: 1:51",
-    "guide": "Dance guide for Astrogazer"
+    "artist": "DJ TOTTO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 154,
+    "length": "1:51",
+    "guide": "Dance guide for Astrogazer",
+    "original_name": "Astrogazer"
   },
   {
     "name": "This Beat Is.....",
-    "description": "Artist: Shoichiro Hirata\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:56",
-    "guide": "Dance guide for This Beat Is....."
+    "artist": "Shoichiro Hirata",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:56",
+    "guide": "Dance guide for This Beat Is.....",
+    "original_name": "This Beat Is....."
   },
   {
     "name": "ALGORITHM",
-    "description": "Artist: SOUND HOLIC feat. Nana Takahashi\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:47",
-    "guide": "Dance guide for ALGORITHM"
+    "artist": "SOUND HOLIC feat. Nana Takahashi",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:47",
+    "guide": "Dance guide for ALGORITHM",
+    "original_name": "ALGORITHM"
   },
   {
     "name": "EGOISM 110",
-    "description": "Artist: U1 Ground-Speed\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:39",
-    "guide": "Dance guide for EGOISM 110"
+    "artist": "U1 Ground-Speed",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:39",
+    "guide": "Dance guide for EGOISM 110",
+    "original_name": "EGOISM 110"
   },
   {
     "name": "BLACK JACKAL",
-    "description": "Artist: Akira Complex\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 2:03",
-    "guide": "Dance guide for BLACK JACKAL"
+    "artist": "Akira Complex",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "2:03",
+    "guide": "Dance guide for BLACK JACKAL",
+    "original_name": "BLACK JACKAL"
   },
   {
-    "name": "Afterimage d'automne",
-    "description": "Artist: 猫叉 feat. 劇団\nAlbum: DANCERUSH STARDOM\nBPM: 232\nLength: 2:02",
-    "guide": "Dance guide for Afterimage d'automne"
+    "name": "Afterimage dautomne",
+    "artist": "猫叉 feat. 劇団",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 232,
+    "length": "2:02",
+    "guide": "Dance guide for Afterimage d'automne",
+    "original_name": "Afterimage d'automne"
   },
   {
-    "name": "Six String Proof (DANCERUSH Style)",
-    "description": "Artist: Yvya feat. Mutsuhiko Izumi\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:47",
-    "guide": "Dance guide for Six String Proof (DANCERUSH Style)"
+    "name": "Six String Proof DANCERUSH Style",
+    "artist": "Yvya feat. Mutsuhiko Izumi",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:47",
+    "guide": "Dance guide for Six String Proof (DANCERUSH Style)",
+    "original_name": "Six String Proof (DANCERUSH Style)"
   },
   {
-    "name": "toy boxer (DANCERUSH Style)",
-    "description": "Artist: S-C-U feat. SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 140\nLength: 1:40",
-    "guide": "Dance guide for toy boxer (DANCERUSH Style)"
+    "name": "toy boxer DANCERUSH Style",
+    "artist": "S-C-U feat. SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 140,
+    "length": "1:40",
+    "guide": "Dance guide for toy boxer (DANCERUSH Style)",
+    "original_name": "toy boxer (DANCERUSH Style)"
   },
   {
-    "name": "Trill auf G (DANCERUSH Style)",
-    "description": "Artist: dj TAKA\nAlbum: いちかのBEMANI投票選抜戦2019 ORIGINAL SOUNDTRACK, despite that its original, long, and ノスタルジア versions are present.\nBPM: 140\nLength: 1:46",
-    "guide": "Dance guide for Trill auf G (DANCERUSH Style)"
+    "name": "Trill auf G DANCERUSH Style",
+    "artist": "dj TAKA",
+    "album": "いちかのBEMANI投票選抜戦2019 ORIGINAL SOUNDTRACK, despite that its original, long, and ノスタルジア versions are present.",
+    "bpm": 140,
+    "length": "1:46",
+    "guide": "Dance guide for Trill auf G (DANCERUSH Style)",
+    "original_name": "Trill auf G (DANCERUSH Style)"
   },
   {
-    "name": "voltississimo (DANCERUSH Style)",
-    "description": "Artist: PHQUASE\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:28",
-    "guide": "Dance guide for voltississimo (DANCERUSH Style)"
+    "name": "voltississimo DANCERUSH Style",
+    "artist": "PHQUASE",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "1:28",
+    "guide": "Dance guide for voltississimo (DANCERUSH Style)",
+    "original_name": "voltississimo (DANCERUSH Style)"
   },
   {
-    "name": "おーまい！らぶりー！すうぃーてぃ！だーりん！ (DANCERUSH Style)",
-    "description": "Artist: PON feat. NU-KO\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:56",
-    "guide": "Dance guide for おーまい！らぶりー！すうぃーてぃ！だーりん！ (DANCERUSH Style)"
+    "name": "おーまいらぶりーすうぃーてぃだーりん DANCERUSH Style",
+    "artist": "PON feat. NU-KO",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:56",
+    "guide": "Dance guide for おーまい！らぶりー！すうぃーてぃ！だーりん！ (DANCERUSH Style)",
+    "original_name": "おーまい！らぶりー！すうぃーてぃ！だーりん！ (DANCERUSH Style)"
   },
   {
-    "name": "最小三倍完全数 (DANCERUSH Style)",
-    "description": "Artist: DJ TECHNORCH\nAlbum: DANCERUSH STARDOM\nBPM: 125\nLength: 1:25",
-    "guide": "Dance guide for 最小三倍完全数 (DANCERUSH Style)"
+    "name": "最小三倍完全数 DANCERUSH Style",
+    "artist": "DJ TECHNORCH",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 125,
+    "length": "1:25",
+    "guide": "Dance guide for 最小三倍完全数 (DANCERUSH Style)",
+    "original_name": "最小三倍完全数 (DANCERUSH Style)"
   },
   {
-    "name": "ミッドナイト☆WAR",
-    "description": "Artist: いちか\nAlbum: DANCERUSH STARDOM\nBPM: 156\nLength: 1:55",
-    "guide": "Dance guide for ミッドナイト☆WAR"
+    "name": "ミッドナイトWAR",
+    "artist": "いちか",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 156,
+    "length": "1:55",
+    "guide": "Dance guide for ミッドナイト☆WAR",
+    "original_name": "ミッドナイト☆WAR"
   },
   {
     "name": "Starlight Kiss",
-    "description": "Artist: BlackY\nAlbum: DANCERUSH STARDOM\nBPM: 127\nLength: 1:45",
-    "guide": "Dance guide for Starlight Kiss"
+    "artist": "BlackY",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 127,
+    "length": "1:45",
+    "guide": "Dance guide for Starlight Kiss",
+    "original_name": "Starlight Kiss"
   },
   {
-    "name": "True Blue (STARDOM Remix)",
-    "description": "Artist: かめりあ\nAlbum: DANCERUSH STARDOM\nBPM: 142\nLength: 2:02",
-    "guide": "Dance guide for True Blue (STARDOM Remix)"
+    "name": "True Blue STARDOM Remix",
+    "artist": "かめりあ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 142,
+    "length": "2:02",
+    "guide": "Dance guide for True Blue (STARDOM Remix)",
+    "original_name": "True Blue (STARDOM Remix)"
   },
   {
-    "name": "glacia (STARDOM Remix)",
-    "description": "Artist: lapix\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:40",
-    "guide": "Dance guide for glacia (STARDOM Remix)"
+    "name": "glacia STARDOM Remix",
+    "artist": "lapix",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:40",
+    "guide": "Dance guide for glacia (STARDOM Remix)",
+    "original_name": "glacia (STARDOM Remix)"
   },
   {
-    "name": "ランカーキラーガール (STARDOM Remix)",
-    "description": "Artist: 中島由貴 feat. いちか\nAlbum: DANCERUSH STARDOM\nBPM: 135\nLength: 1:57",
-    "guide": "Dance guide for ランカーキラーガール (STARDOM Remix)"
+    "name": "ランカーキラーガール STARDOM Remix",
+    "artist": "中島由貴 feat. いちか",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 135,
+    "length": "1:57",
+    "guide": "Dance guide for ランカーキラーガール (STARDOM Remix)",
+    "original_name": "ランカーキラーガール (STARDOM Remix)"
   },
   {
     "name": "new heaven",
-    "description": "Artist: kiraku\nAlbum: DANCERUSH STARDOM\nBPM: 133\nLength: 1:47",
-    "guide": "Dance guide for new heaven"
+    "artist": "kiraku",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 133,
+    "length": "1:47",
+    "guide": "Dance guide for new heaven",
+    "original_name": "new heaven"
   },
   {
     "name": "ATRAX",
-    "description": "Artist: HuΣeR\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:59",
-    "guide": "Dance guide for ATRAX"
+    "artist": "HuΣeR",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:59",
+    "guide": "Dance guide for ATRAX",
+    "original_name": "ATRAX"
   },
   {
     "name": "Butterfly Twist",
-    "description": "Artist: Yooh\nAlbum: DANCERUSH STARDOM\nBPM: 160\nLength: 2:06",
-    "guide": "Dance guide for Butterfly Twist"
+    "artist": "Yooh",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 160,
+    "length": "2:06",
+    "guide": "Dance guide for Butterfly Twist",
+    "original_name": "Butterfly Twist"
   },
   {
     "name": "Our Soul",
-    "description": "Artist: CaZ\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:50",
-    "guide": "Dance guide for Our Soul"
+    "artist": "CaZ",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:50",
+    "guide": "Dance guide for Our Soul",
+    "original_name": "Our Soul"
   },
   {
-    "name": "ラブキラ☆スプラッシュ",
-    "description": "Artist: Sota F. feat. いちか\nAlbum: DANCERUSH STARDOM\nBPM: 152\nLength: 2:03",
-    "guide": "Dance guide for ラブキラ☆スプラッシュ"
+    "name": "ラブキラスプラッシュ",
+    "artist": "Sota F. feat. いちか",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 152,
+    "length": "2:03",
+    "guide": "Dance guide for ラブキラ☆スプラッシュ",
+    "original_name": "ラブキラ☆スプラッシュ"
   },
   {
     "name": "GOLDEN CROSS",
-    "description": "Artist: dj REMO-CON feat. dj TAKA\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 2:01",
-    "guide": "Dance guide for GOLDEN CROSS"
+    "artist": "dj REMO-CON feat. dj TAKA",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "2:01",
+    "guide": "Dance guide for GOLDEN CROSS",
+    "original_name": "GOLDEN CROSS"
   },
   {
-    "name": "サヨナラ・ヘヴン",
-    "description": "Artist: 猫叉Master\nAlbum: BEMANI 8bit collection.\nBPM: 111\nLength: 2:05",
-    "guide": "Dance guide for サヨナラ・ヘヴン"
+    "name": "サヨナラヘヴン",
+    "artist": "猫叉Master",
+    "album": "BEMANI 8bit collection.",
+    "bpm": 111,
+    "length": "2:05",
+    "guide": "Dance guide for サヨナラ・ヘヴン",
+    "original_name": "サヨナラ・ヘヴン"
   },
   {
     "name": "カゴノトリ",
-    "description": "Artist: 橙色特 feat. 別室\nAlbum: versions.\nBPM: 140\nLength: 1:56",
-    "guide": "Dance guide for カゴノトリ"
+    "artist": "橙色特 feat. 別室",
+    "album": "versions.",
+    "bpm": 140,
+    "length": "1:56",
+    "guide": "Dance guide for カゴノトリ",
+    "original_name": "カゴノトリ"
   },
   {
     "name": "ERROR CODE",
-    "description": "Artist: C-Show\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 2:09",
-    "guide": "Dance guide for ERROR CODE"
+    "artist": "C-Show",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "2:09",
+    "guide": "Dance guide for ERROR CODE",
+    "original_name": "ERROR CODE"
   },
   {
     "name": "Voyager",
-    "description": "Artist: lapix\nAlbum: DANCERUSH STARDOM\nBPM: 145\nLength: 2:02",
-    "guide": "Dance guide for Voyager"
+    "artist": "lapix",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 145,
+    "length": "2:02",
+    "guide": "Dance guide for Voyager",
+    "original_name": "Voyager"
   },
   {
     "name": "RAIN",
-    "description": "Artist: dj TAKA\nAlbum: DANCERUSH STARDOM\nBPM: 159\nLength: 1:51",
-    "guide": "Dance guide for RAIN"
+    "artist": "dj TAKA",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 159,
+    "length": "1:51",
+    "guide": "Dance guide for RAIN",
+    "original_name": "RAIN"
   },
   {
-    "name": "Sparkle Smilin'",
-    "description": "Artist: Qrispy Joybox feat. いちか\nAlbum: DANCERUSH STARDOM\nBPM: 180\nLength: 1:50",
-    "guide": "Dance guide for Sparkle Smilin'"
+    "name": "Sparkle Smilin",
+    "artist": "Qrispy Joybox feat. いちか",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 180,
+    "length": "1:50",
+    "guide": "Dance guide for Sparkle Smilin'",
+    "original_name": "Sparkle Smilin'"
   },
   {
     "name": "狂水一華",
-    "description": "Artist: HuΣeR feat. SYUNN feat. いちか\nAlbum: DANCERUSH STARDOM\nBPM: 160\nLength: 1:59",
-    "guide": "Dance guide for 狂水一華"
+    "artist": "HuΣeR feat. SYUNN feat. いちか",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 160,
+    "length": "1:59",
+    "guide": "Dance guide for 狂水一華",
+    "original_name": "狂水一華"
   },
   {
     "name": "Jetcoaster Windy",
-    "description": "Artist: dj TAKA\nAlbum: DANCERUSH STARDOM\nBPM: 268\nLength: 2:03",
-    "guide": "Dance guide for Jetcoaster Windy"
+    "artist": "dj TAKA",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 268,
+    "length": "2:03",
+    "guide": "Dance guide for Jetcoaster Windy",
+    "original_name": "Jetcoaster Windy"
   },
   {
     "name": "X-ray binary",
-    "description": "Artist: Trance Liquid\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 2:00",
-    "guide": "Dance guide for X-ray binary"
+    "artist": "Trance Liquid",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "2:00",
+    "guide": "Dance guide for X-ray binary",
+    "original_name": "X-ray binary"
   },
   {
     "name": "CONNECT-",
-    "description": "Artist: Sota Fujimori\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:55",
-    "guide": "Dance guide for CONNECT-"
+    "artist": "Sota Fujimori",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:55",
+    "guide": "Dance guide for CONNECT-",
+    "original_name": "CONNECT-"
   },
   {
-    "name": "世界の果てに約束の凱歌を (STARDOM Remix)",
-    "description": "Artist: JY feat. UNN\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 1:47",
-    "guide": "Dance guide for 世界の果てに約束の凱歌を (STARDOM Remix)"
+    "name": "世界の果てに約束の凱歌を STARDOM Remix",
+    "artist": "JY feat. UNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "1:47",
+    "guide": "Dance guide for 世界の果てに約束の凱歌を (STARDOM Remix)",
+    "original_name": "世界の果てに約束の凱歌を (STARDOM Remix)"
   },
   {
     "name": "Vamos A Bailar",
-    "description": "Artist: Yooh\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 2:09",
-    "guide": "Dance guide for Vamos A Bailar"
+    "artist": "Yooh",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "2:09",
+    "guide": "Dance guide for Vamos A Bailar",
+    "original_name": "Vamos A Bailar"
   },
   {
     "name": "ここからよろしく大作戦143",
-    "description": "Artist: あさき隊\nAlbum: booklets do not list guitar work for ここからよろしく大作戦143.\nBPM: 184\nLength: 2:10",
-    "guide": "Dance guide for ここからよろしく大作戦143"
+    "artist": "あさき隊",
+    "album": "booklets do not list guitar work for ここからよろしく大作戦143.",
+    "bpm": 184,
+    "length": "2:10",
+    "guide": "Dance guide for ここからよろしく大作戦143",
+    "original_name": "ここからよろしく大作戦143"
   },
   {
     "name": "十六夜セツナ",
-    "description": "Artist: Xceon feat. Mayumi Morinaga\nAlbum: DANCERUSH STARDOM\nBPM: 160\nLength: 2:02",
-    "guide": "Dance guide for 十六夜セツナ"
+    "artist": "Xceon feat. Mayumi Morinaga",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 160,
+    "length": "2:02",
+    "guide": "Dance guide for 十六夜セツナ",
+    "original_name": "十六夜セツナ"
   },
   {
     "name": "FUTURE is Dead",
-    "description": "Artist: C-Show\nAlbum: DANCERUSH STARDOM\nBPM: 110\nLength: 1:57",
-    "guide": "Dance guide for FUTURE is Dead"
+    "artist": "C-Show",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 110,
+    "length": "1:57",
+    "guide": "Dance guide for FUTURE is Dead",
+    "original_name": "FUTURE is Dead"
   },
   {
-    "name": "MA・TSU・RI",
-    "description": "Artist: かなたん feat. アマギセーラ feat. ぁゅ feat. 藤森崇多\nAlbum: DANCERUSH STARDOM\nBPM: 160\nLength: 1:53",
-    "guide": "Dance guide for MA・TSU・RI"
+    "name": "MATSURI",
+    "artist": "かなたん feat. アマギセーラ feat. ぁゅ feat. 藤森崇多",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 160,
+    "length": "1:53",
+    "guide": "Dance guide for MA・TSU・RI",
+    "original_name": "MA・TSU・RI"
   },
   {
-    "name": "チュッチュ♪マチュピチュ",
-    "description": "Artist: ななひら feat. Nana Takahashi feat. 猫体質 feat. 劇ダンサーレコード\nAlbum: DANCERUSH STARDOM\nBPM: 130\nLength: 1:55",
-    "guide": "Dance guide for チュッチュ♪マチュピチュ"
+    "name": "チュッチュマチュピチュ",
+    "artist": "ななひら feat. Nana Takahashi feat. 猫体質 feat. 劇ダンサーレコード",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 130,
+    "length": "1:55",
+    "guide": "Dance guide for チュッチュ♪マチュピチュ",
+    "original_name": "チュッチュ♪マチュピチュ"
   },
   {
     "name": "LIKE A VAMPIRE",
-    "description": "Artist: koyomi feat. 星野奏子 feat. TAKA\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 2:07",
-    "guide": "Dance guide for LIKE A VAMPIRE"
+    "artist": "koyomi feat. 星野奏子 feat. TAKA",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "2:07",
+    "guide": "Dance guide for LIKE A VAMPIRE",
+    "original_name": "LIKE A VAMPIRE"
   },
   {
     "name": "スーパー戦湯ババンバーン",
-    "description": "Artist: すわひでお feat. 秋成 feat. かぼちゃ feat. 藍月なくる feat. NU-KO feat. 八戸亀生羅\nAlbum: DANCERUSH STARDOM\nBPM: 94-187\nLength: 2:07",
-    "guide": "Dance guide for スーパー戦湯ババンバーン"
+    "artist": "すわひでお feat. 秋成 feat. かぼちゃ feat. 藍月なくる feat. NU-KO feat. 八戸亀生羅",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      94,
+      187
+    ],
+    "length": "2:07",
+    "guide": "Dance guide for スーパー戦湯ババンバーン",
+    "original_name": "スーパー戦湯ババンバーン"
   },
   {
     "name": "Globe Glitter",
-    "description": "Artist: Sana feat. ATSUMI UEDA feat. PON\nAlbum: DANCERUSH STARDOM\nBPM: 190\nLength: 1:59",
-    "guide": "Dance guide for Globe Glitter"
+    "artist": "Sana feat. ATSUMI UEDA feat. PON",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 190,
+    "length": "1:59",
+    "guide": "Dance guide for Globe Glitter",
+    "original_name": "Globe Glitter"
   },
   {
     "name": "ユメブキ",
-    "description": "Artist: 紫崎 雪 feat. Risa Yuzuki feat. 709sec. feat. PHQUASE feat. SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 100\nLength: 1:58",
-    "guide": "Dance guide for ユメブキ"
+    "artist": "紫崎 雪 feat. Risa Yuzuki feat. 709sec. feat. PHQUASE feat. SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 100,
+    "length": "1:58",
+    "guide": "Dance guide for ユメブキ",
+    "original_name": "ユメブキ"
   },
   {
     "name": "Triple Cross",
-    "description": "Artist: dj TAKA feat. DJ YOSHITAKA feat. SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 196\nLength: 2:00",
-    "guide": "Dance guide for Triple Cross"
+    "artist": "dj TAKA feat. DJ YOSHITAKA feat. SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 196,
+    "length": "2:00",
+    "guide": "Dance guide for Triple Cross",
+    "original_name": "Triple Cross"
   },
   {
     "name": "Aftermath",
-    "description": "Artist: 猫叉Master feat. あさき feat. Yvya\nAlbum: booklet.\nBPM: 100\nLength: 2:13",
-    "guide": "Dance guide for Aftermath"
+    "artist": "猫叉Master feat. あさき feat. Yvya",
+    "album": "booklet.",
+    "bpm": 100,
+    "length": "2:13",
+    "guide": "Dance guide for Aftermath",
+    "original_name": "Aftermath"
   },
   {
     "name": "Sunshine let me find a way",
-    "description": "Artist: コバヤシユウヤ feat. You-Re:\nAlbum: DANCERUSH STARDOM\nBPM: 132\nLength: 2:04",
-    "guide": "Dance guide for Sunshine let me find a way"
+    "artist": "コバヤシユウヤ feat. You-Re:",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 132,
+    "length": "2:04",
+    "guide": "Dance guide for Sunshine let me find a way",
+    "original_name": "Sunshine let me find a way"
   },
   {
     "name": "Easy Peasy",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 138\nLength: 1:42",
-    "guide": "Dance guide for Easy Peasy"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 138,
+    "length": "1:42",
+    "guide": "Dance guide for Easy Peasy",
+    "original_name": "Easy Peasy"
   },
   {
     "name": "Go Down",
-    "description": "Artist: KO3\nAlbum: DANCERUSH STARDOM\nBPM: 126\nLength: 1:53",
-    "guide": "Dance guide for Go Down"
+    "artist": "KO3",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 126,
+    "length": "1:53",
+    "guide": "Dance guide for Go Down",
+    "original_name": "Go Down"
   },
   {
     "name": "Funky Street",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 100\nLength: 1:56",
-    "guide": "Dance guide for Funky Street"
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 100,
+    "length": "1:56",
+    "guide": "Dance guide for Funky Street",
+    "original_name": "Funky Street"
   },
   {
     "name": "FIRE VOLCANO",
-    "description": "Artist: SOUND HOLIC feat. Nana Takahashi\nAlbum: DANCERUSH STARDOM\nBPM: 155\nLength: 2:02",
-    "guide": "Dance guide for FIRE VOLCANO"
+    "artist": "SOUND HOLIC feat. Nana Takahashi",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 155,
+    "length": "2:02",
+    "guide": "Dance guide for FIRE VOLCANO",
+    "original_name": "FIRE VOLCANO"
   },
   {
-    "name": "Acid,Tribal & Dance",
-    "description": "Artist: Relect\nAlbum: DANCERUSH STARDOM\nBPM: 126\nLength: 1:47",
-    "guide": "Dance guide for Acid,Tribal & Dance"
+    "name": "AcidTribal  Dance",
+    "artist": "Relect",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 126,
+    "length": "1:47",
+    "guide": "Dance guide for Acid,Tribal & Dance",
+    "original_name": "Acid,Tribal & Dance"
   },
   {
     "name": "New Decade",
-    "description": "Artist: Sota F.\nAlbum: DANCERUSH STARDOM\nBPM: 100-400\nLength: 1:29",
-    "guide": "Dance guide for New Decade"
+    "artist": "Sota F.",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      100,
+      400
+    ],
+    "length": "1:29",
+    "guide": "Dance guide for New Decade",
+    "original_name": "New Decade"
   },
   {
     "name": "Necroxis Girl",
-    "description": "Artist: HuΣeR\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:59",
-    "guide": "Dance guide for Necroxis Girl"
+    "artist": "HuΣeR",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:59",
+    "guide": "Dance guide for Necroxis Girl",
+    "original_name": "Necroxis Girl"
   },
   {
     "name": "新蛇姫",
-    "description": "Artist: U1-ASAMi\nAlbum: DANCERUSH STARDOM\nBPM: 115-230\nLength: 2:02",
-    "guide": "Dance guide for 新蛇姫"
+    "artist": "U1-ASAMi",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      115,
+      230
+    ],
+    "length": "2:02",
+    "guide": "Dance guide for 新蛇姫",
+    "original_name": "新蛇姫"
   },
   {
     "name": "Dance With The Dead",
-    "description": "Artist: SYUNN\nAlbum: DANCERUSH STARDOM\nBPM: 150\nLength: 1:51",
-    "guide": "Dance guide for Dance With The Dead"
+    "artist": "SYUNN",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 150,
+    "length": "1:51",
+    "guide": "Dance guide for Dance With The Dead",
+    "original_name": "Dance With The Dead"
   },
   {
     "name": "VOLAQUAS",
-    "description": "Artist: DJ TOTTO VS 兎々\nAlbum: DANCERUSH STARDOM\nBPM: 106-212\nLength: 2:08",
-    "guide": "Dance guide for VOLAQUAS"
+    "artist": "DJ TOTTO VS 兎々",
+    "album": "DANCERUSH STARDOM",
+    "bpm": [
+      106,
+      212
+    ],
+    "length": "2:08",
+    "guide": "Dance guide for VOLAQUAS",
+    "original_name": "VOLAQUAS"
   },
   {
-    "name": "パーフェクトイーター (STARDOM Remix)",
-    "description": "Artist: KE!JU\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 1:43",
-    "guide": "Dance guide for パーフェクトイーター (STARDOM Remix)"
+    "name": "パーフェクトイーター STARDOM Remix",
+    "artist": "KE!JU",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "1:43",
+    "guide": "Dance guide for パーフェクトイーター (STARDOM Remix)",
+    "original_name": "パーフェクトイーター (STARDOM Remix)"
   },
   {
     "name": "Afterhours",
-    "description": "Artist: MK\nAlbum: DANCERUSH STARDOM\nBPM: 128\nLength: 2:05",
-    "guide": "Dance guide for Afterhours"
+    "artist": "MK",
+    "album": "DANCERUSH STARDOM",
+    "bpm": 128,
+    "length": "2:05",
+    "guide": "Dance guide for Afterhours",
+    "original_name": "Afterhours"
   }
 ]

@@ -2,6 +2,7 @@ package drsServer;
 
 import org.bson.BasicBSONObject;
 import org.bson.Document;
+import org.bson.conversions.Bson;
 import org.json.JSONObject;
 
 import com.mongodb.*;
@@ -12,14 +13,15 @@ import com.mongodb.client.MongoClients;
 import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoDatabase;
 import com.mongodb.client.MongoIterable;
+import com.mongodb.client.model.Filters;
+import com.mongodb.client.model.Updates;
 
 import java.util.*;
 
 
 public class MongoDB {
 	
-	private String MONGODB_URI="mongodb+srv://user:AYb27hzPpvHQRvwq@cluster0.oof0fke.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
-	
+	private String MONGODB_URI= System.getenv("MONGODB_URI");
 	private MongoClient mongoClient;
 	private MongoDatabase db;
 	private MongoCollection<Document> songs;
@@ -76,8 +78,11 @@ public class MongoDB {
 	
 	//Create document from String array
 	public static Document makeDocument(String[] member) {
-		return new Document("name", member[0])
-				.append("description", member[1]).append("guide", member[2]);
+		return new Document("name", member[0]).append("original_name", member[1])
+				.append("artist", member[2]).append("album", member[3])
+				.append("bpm", member[4]).append("length", member[5])
+				.append("description", "").append("guide","")
+				;
 	}
 	/*
 	//Update a document in a collection
@@ -99,33 +104,63 @@ public class MongoDB {
 	
 	public static void addSong(Document doc,MongoCollection<Document> coll) {
 		
-//		if(checkCustomer(doc,coll)==false) {
-//			Document memberDoc = makeDocument(doc);
+		if(checkDocument(doc,coll)==false) {
 			coll.insertOne(doc);
-//		}
+			System.out.println("Added song!");
+		} else {
+			System.out.println("Already exists!");
+		}
 		
 	}	
-/*	
-	public static boolean checkCustomer(Customer customer,MongoCollection<Document> coll) {
+	public static boolean checkDocument(Document check,MongoCollection<Document> coll) {
 		
-		Document memberDoc = makeDocument(customer.getMongoString());
+		String comparator = "name";
+		
 		FindIterable<Document> documents = coll.find();
 		Iterator<Document> it = documents.iterator();
 		
-		boolean isCustomer = false;
+		boolean exists = false;
 		
 		while(it.hasNext()) {
 			Document doc = it.next();
-			if((doc.get("username").equals(memberDoc.get("username"))) &&
-				doc.get("password").equals(memberDoc.get("password"))) {		
-				isCustomer = true;
+			if((doc.get(comparator).equals(check.get(comparator)))) {		
+				exists = true;
 				break;
 			}			
 		}
 		
-		return isCustomer;
+		return exists;
 		
 	}
 	
-*/
+	public static boolean deleteSong(String name,MongoCollection<Document> coll) {
+		boolean deleted = false;
+		Document foundDocument = coll.find(Filters.eq("name",name)).first();
+		if(foundDocument == null) {
+			System.out.println("Song does not exist!");
+		} else {
+			coll.deleteOne(foundDocument);
+			System.out.println("Deleted song! " + foundDocument.get("name"));
+			deleted = true;
+		}
+		return deleted;
+	}
+	
+	public static boolean modifyDescription(String name, String description,MongoCollection<Document> coll) {
+		boolean modified = false;
+
+		Document foundDocument = coll.find(Filters.eq("name",name)).first();
+		if(foundDocument == null) {
+			System.out.println("Song does not exist!");
+		} else {
+			Bson update = Updates.set("description", description);
+			coll.updateOne(foundDocument,update);
+			System.out.println("Updated!");
+			modified = true;
+		}
+		
+		return modified;
+		
+	}
+	
 }
